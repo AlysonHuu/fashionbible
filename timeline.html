@@ -3,204 +3,484 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>fashionbible</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+    <title>Timeline — Fashion Bible</title>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="Accueil.css">
+    <link rel="stylesheet" href="index.css">
     <link rel="stylesheet" href="alyson.css">
 </head>
 <body>
 
-  <header class="py-4">
+    <header class="py-4">
         <h1 class="text-center">FASHION BIBLE</h1>
-        
 
-        <nav aria-label="Sommaire">
+    
+        <nav aria-label="Navigation principale">
             <ul class="nav justify-content-center">
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html">Accueil</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#partie-2">Forecast</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#partie-3">Latest</a>
-                </li>
-                 <li class="nav-item">
-                    <a class="nav-link" href="#partie-4">Next</a>
-                </li>
-                 <li class="nav-item">
-                    <a class="nav-link" href="#partie-5">Archives</a>
-                </li>
-                 <li class="nav-item">
-                    <a class="nav-link" href="timeline.html">Timeline</a>
-                </li>
-                 <li class="nav-item">
-                    <a class="nav-link" href="#partie-7">Radar</a>
-                </li>
-                 <li class="nav-item">
-                    <a class="nav-link" href="#partie-8">Rankings</a>
-                </li>
-                 <li class="nav-item">
-                    <a class="nav-link" href="#glossaire">Glossaire</a>
-                </li>
-               
+                <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="#partie-2">Forecast</a></li>
+                <li class="nav-item"><a class="nav-link" href="latest.html">Latest</a></li>
+                <li class="nav-item"><a class="nav-link" href="#partie-4">Next</a></li>
+                <li class="nav-item"><a class="nav-link" href="#partie-5">Archives</a></li>
+                <li class="nav-item"><a class="nav-link" href="timeline.html" aria-current="page">Timeline</a></li>
+                <li class="nav-item"><a class="nav-link" href="#partie-7">Radar</a></li>
+                 <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="lists.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Rankings
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="lists.html#titre-marques">Top 10 — Hottest Brands</a></li>
+                    <li><a class="dropdown-item" href="lists.html#titre-mannequins">Top 9 — Mannequins printemps 2027</a></li>
+                    <li><a class="dropdown-item" href="lists.html#titre-defiles-2026">Top 11 — Défilés attendus PE 2026</a></li>
+                    <li><a class="dropdown-item" href="lists.html#titre-mannequins-2025">Top 10 — Mannequins stars 2025</a></li>
+                    <li><a class="dropdown-item" href="lists.html#titre-mannequins-25-ans">Mannequins des 25 dernières années</a></li>
+                </ul>
+            </li>
+                <li class="nav-item"><a class="nav-link" href="#glossaire">Glossaire</a></li>
             </ul>
         </nav>
-        <nav aria-label="Sommaire de l'article" class="mt-3">
-                <ul class="frise-sommaire">
-                 <li><a href="#1700-1900">1700 – 1900</a></li>
-                 <li><a href="#1900-1950">1900 – 1950</a></li>
-                  <li><a href="#1950-2000">1950 – 2000</a></li>
-                  <li><a href="#2000-2020">2000 – 2020</a></li>
-                    <li><a href="#2010-2020">2010 – 2020</a></li>
-                
-             </ul>
-</nav>
 
-      
+
+        <nav aria-label="Sommaire de la chronologie" class="mt-3">
+            <ul class="frise-sommaire">
+                <li><a href="#1700-1900">1700 – 1900</a></li>
+                <li><a href="#1852-1870">1852 – 1870</a></li>
+                <li><a href="#1900-1930">1900 – 1930</a></li>
+                <li><a href="#1940-1960">1940 – 1960</a></li>
+                <li><a href="#1970-1985">1970 – 1985</a></li>
+                <li><a href="#1990-2000">1990 – 2000</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main>
+        <article class="article-principal">
 
+            <h2 class="titre-page">TIMELINE</h2>
 
-        <article>
-
-            <h1 class="titre-page">TIMELINE</h1>
-     
-           <section id="1700-1900" class="article-timeline">
-            
-            <!-- 1. Introduction centrée au-dessus -->
-            <div class="intro-periode">
-                <h3>1700-1900 : LES ORIGINES DE LA HAUTE COUTURE D’AUJOURD’HUI</h3>
-                <p>
-                    Paris développe son activité textile et voit apparaître les premières publications illustrées consacrées aux tendances vestimentaires.
-                    Au XVIIe siècle, sous le règne de Louis XIV, la France affirme progressivement son influence sur les tendances européennes. 
-                    La cour de Versailles devient une référence en matière d'élégance.
-                </p>
-            </div>
-
-
-            <div class="bloc-rose-bertin">
-                <div class="texte">
-                    <h4>Rose Bertin (1747-1813) :</h4>
+           
+            <section id="1700-1900" class="section-periode">
+                
+                <div class="introduction-periode">
+                    <h3>1700 – 1900 : Les origines de la haute couture d’aujourd’hui</h3>
                     <p>
-                        Marie-Jeanne Bertin, dite Rose Bertin, voit sa vie de marchande de modes prendre un tournant lorsque Marie-Antoinette, 
-                        jeune reine de France, fait d’elle sa « Ministre des modes ». Aux côtés de la souveraine, la couturière va considérablement influencer l'habillement et fonder les prémices de la haute-couture.
-                        C'est toutefois au XIXe siècle que la mode moderne connaît une transformation majeure. Avec l'industrialisation, le développement des moyens de communication et l'essor des grands magasins,
-                        les vêtements deviennent plus accessibles. Parallèlement, une nouvelle forme de création apparaît : la haute couture.
+                        Paris développe son activité textile et voit apparaître les premières publications illustrées consacrées aux tendances vestimentaires.
+                        Au XVIIe siècle, sous le règne de Louis XIV, la France affirme progressivement son influence sur les tendances européennes. 
+                        La cour de Versailles devient une référence en matière d'élégance.
                     </p>
                 </div>
 
-                <div class="image-rose-bertin">
-                    <img src="images/RoseBertin.jpeg" alt="Rose Bertin">
-                </div>
-            </div>
+                <div class="bloc-portrait">
+                    <div class="zone-texte">
+                        <h4>Rose Bertin (1747–1813)</h4>
+                        <p>
+                            Marie-Jeanne Bertin, dite Rose Bertin, voit sa vie de marchande de modes prendre un tournant lorsque Marie-Antoinette, 
+                            jeune reine de France, fait d'elle sa <q>Ministre des modes</q>. Aux côtés de la souveraine, la couturière va considérablement influencer l'habillement et fonder les prémices de la <a href="#def-haute-couture">haute couture</a>.
+                        </p>
+                        <p>
+                            C'est toutefois au XIXe siècle que la mode moderne connaît une transformation majeure. Avec l'industrialisation, le développement des moyens de communication et l'essor des grands magasins,
+                            les vêtements deviennent plus accessibles. Parallèlement, une nouvelle forme de création apparaît : la haute couture.
+                        </p>
+                    </div>
 
-        </section>
-
-
-           <section id="1852-1870" class="article-timeline">
-            
-        
-            <div class="intro-periode">
-                <h3>1852 - 1870 : SOUS L'EMPIRE DES CRINOLINES:</h3>
-
-                <p>
-                   
-                Sous le Second Empire, la mode française connaît une période de grande prospérité, portée par le développement économique, industriel et culturel de Paris. Sous le règne de Napoléon III, la capitale devient un centre incontournable du luxe et de l'élégance, tandis que l'impératrice Eugénie contribue largement à diffuser les tendances vestimentaires de son époque.
-                La silhouette féminine est alors dominée par la crinoline, devenue l'un des symboles emblématiques de cette période. Initialement constituée d'un jupon rigidifié, elle évolue à partir de 1859 en une structure composée de cerceaux métalliques, permettant de donner un volume spectaculaire aux jupes. Les robes se caractérisent par un corsage ajusté, une taille très marquée et une jupe ample pouvant atteindre près de 180 centimètres de diamètre. Les étoffes luxueuses, telles que la soie, le taffetas, la moire, la dentelle et le tulle, sont particulièrement appréciées. Volants, rubans, franges et broderies viennent compléter ces tenues richement ornées.
-
-                La mode devient également le reflet d'une vie mondaine particulièrement active. Les femmes de la haute société, tout comme les élégantes issues d'autres milieux, peuvent changer de tenue jusqu'à cinq fois par jour selon leurs activités : promenades, visites, dîners, réceptions, spectacles ou bals organisés à la cour impériale. Chaque occasion possède son propre vestiaire, des robes de jour aux toilettes de grand soir.
-                Parallèlement, le développement des chemins de fer et du tourisme favorise l'apparition de nouvelles tenues adaptées aux voyages, aux séjours à la montagne et aux stations balnéaires. Capes, mantelets, ombrelles, chapeaux, bottines et costumes de promenade enrichissent ainsi le vestiaire féminin.
-                Cette période marque également un tournant dans l'histoire de l'industrie de la mode. Les grands magasins, comme Le Bon Marché, Le Printemps ou le Louvre, se développent et contribuent à la diffusion des tendances. Les expositions universelles de 1855 et 1867 font quant à elles rayonner le savoir-faire français à l'international, notamment dans les domaines du textile, de la joaillerie et des arts décoratifs.
-
-                </p>
-
-                  <div class="image-crinoline">
-                    <img src="images/crinoline.gif.jpeg" alt="crinoline">
+                    <figure class="zone-image">
+                        <img src="images/RoseBertin.jpeg" alt="Portrait de Rose Bertin, marchande de modes de Marie-Antoinette">
+                        <figcaption>Portrait de Rose Bertin (1747–1813), première marchande de modes reconnue à la cour de Versailles.</figcaption>
+                    </figure>
                 </div>
 
-            </div>
+            </section>
 
-            
-            <div class="bloc-Charles-Frederick-Worth">
-                <div class="texte">
-                    <h4> Charles Frederick Worth (1825-1895) : fondateur de la Haute Couture </h4>
-                    <h5>La naissance du créateur de mode : la haute couture devient une industrie de luxe et le vêtement une véritable œuvre d'art.</h5>
+          
+            <section id="1852-1870" class="section-periode">
+
+               <div class="intro-illustree">
+                <div class="texte-sans-cadre">
+                        <h3>1852 – 1870 : Sous l'empire des crinolines</h3>
+                        <p>
+                            Sous le Second Empire, la mode française connaît une période de grande prospérité, portée par le développement économique, industriel et culturel de Paris. Sous le règne de Napoléon III, la capitale devient un centre incontournable du luxe et de l'élégance, tandis que l'impératrice Eugénie contribue largement à diffuser les tendances vestimentaires de son époque.
+                        </p>
+                        <p>
+                            La silhouette féminine est alors dominée par la <a href="#def-crinoline">crinoline</a>, devenue l'un des symboles emblématiques de cette période. Initialement constituée d'un jupon rigidifié, elle évolue à partir de 1859 en une structure composée de cerceaux métalliques, permettant de donner un volume spectaculaire aux jupes. Les robes se caractérisent par un corsage ajusté, une taille très marquée et une jupe ample pouvant atteindre près de 180 centimètres de diamètre. Les étoffes luxueuses, telles que la soie, le taffetas, la moire, la dentelle et le tulle, sont particulièrement appréciées. Volants, rubans, franges et broderies viennent compléter ces tenues richement ornées.
+                        </p>
+                        <p>
+                            La mode devient également le reflet d'une vie mondaine particulièrement active. Les femmes de la haute société, tout comme les élégantes issues d'autres milieux, peuvent changer de tenue jusqu'à cinq fois par jour selon leurs activités : promenades, visites, dîners, réceptions, spectacles ou bals organisés à la cour impériale. Chaque occasion possède son propre vestiaire, des robes de jour aux toilettes de grand soir.
+                        </p>
+                        <p>
+                            Parallèlement, le développement des chemins de fer et du tourisme favorise l'apparition de nouvelles tenues adaptées aux voyages, aux séjours à la montagne et aux stations balnéaires. Capes, mantelets, ombrelles, chapeaux, bottines et costumes de promenade enrichissent ainsi le vestiaire féminin.
+                        </p>
+                        <p>
+                            Cette période marque également un tournant dans l'histoire de l'industrie de la mode. Les grands magasins, comme Le Bon Marché, Le Printemps ou le Louvre, se développent et contribuent à la diffusion des tendances. Les expositions universelles de 1855 et 1867 font quant à elles rayonner le savoir-faire français à l'international, notamment dans les domaines du textile, de la joaillerie et des arts décoratifs.
+                        </p>
+                    </div>
+
+                    <figure class="zone-image">
+                        <img src="images/crinoline.gif.jpeg" alt="Illustration d'une robe à crinoline volumineuse sous le Second Empire">
+                        <figcaption>Crinoline volumineuse sous le Second Empire.</figcaption>
+                    </figure>
+                </div>
+
+                <div class="bloc-biographie">
+                    <h4>Charles Frederick Worth (1825–1895) : fondateur de la Haute Couture</h4>
+
+                    <h5>La naissance du créateur de mode</h5>
                     <p>
-                        Né le 13 octobre 1825 à Bourne, au Royaume-Uni, Charles Frederick Worth est un couturier britannique qui va profondément transformer l'univers de la mode parisienne.
+                        La haute couture devient une industrie de luxe et le vêtement une véritable œuvre d'art. Né le 13 octobre 1825 à Bourne, au Royaume-Uni, Charles Frederick Worth est un couturier britannique qui va profondément transformer l'univers de la mode parisienne.
+                    </p>
+                    <p>
                         Arrivé à Paris en 1845, il commence sa carrière auprès de la prestigieuse maison Gagelin, spécialisée dans les tissus et les articles de mode. Il y développe son savoir-faire, conçoit ses premières créations et présente ses modèles lors des expositions universelles de Londres en 1851 et de Paris en 1855.
-                        Fort de cette expérience, il décide de créer sa propre maison de couture. En 1858, il fonde, avec son associé Otto Bobergh, la maison Worth & Bobergh, au 7, rue de la Paix, à Paris.
-                        Cette création marque un tournant dans l'histoire de la mode. Jusqu'alors, les vêtements étaient principalement réalisés à la demande des clientes, selon leurs envies et leurs exigences. Worth bouleverse cette pratique en proposant ses propres modèles, imaginés à l'avance et présentés à sa clientèle. Il ne se contente plus d'exécuter une commande : il impose sa vision artistique et devient un véritable créateur de mode.
-
+                    </p>
+                    <p>
+                        Fort de cette expérience, il décide de créer sa propre maison de couture. En 1858, il fonde, avec son associé Otto Bobergh, la maison Worth &amp; Bobergh, au 7, rue de la Paix, à Paris. Jusqu'alors, les vêtements étaient principalement réalisés à la demande des clientes. Worth bouleverse cette pratique en proposant ses propres modèles, imaginés à l'avance et présentés à sa clientèle. Il ne se contente plus d'exécuter une commande : il impose sa vision artistique et devient un véritable créateur de mode.
                     </p>
 
-                     <h5>L'invention des collections saisonnières</h5>
-
-                     <p>Charles Frederick Worth instaure un nouveau rythme dans la création vestimentaire en organisant ses collections selon les saisons : printemps-été et automne-hiver.
-                        Les clientes peuvent ainsi découvrir les nouvelles créations, sélectionner leurs modèles préférés et les faire réaliser sur mesure, en fonction de leurs mensurations.
-                        Cette nouvelle organisation transforme progressivement le fonctionnement de la couture. Le couturier devient celui qui imagine les tendances et propose une direction artistique, tandis que la cliente choisit parmi les modèles présentés.
+                    <h5>L'invention des collections saisonnières</h5>
+                    <p>
+                        Charles Frederick Worth instaure un nouveau rythme dans la création vestimentaire en organisant ses collections selon les saisons : printemps-été et automne-hiver. Les clientes peuvent ainsi découvrir les nouvelles créations, sélectionner leurs modèles préférés et les faire réaliser sur mesure, en fonction de leurs mensurations. Le couturier devient celui qui imagine les tendances et propose une direction artistique, tandis que la cliente choisit parmi les modèles présentés.
                     </p>
 
                     <h5>La naissance de la griffe : le couturier devient un artiste</h5>
-
-                    <p>L'une des grandes innovations de Worth réside dans la reconnaissance du créateur à travers ses œuvres.
-                        À l'image d'un peintre qui signe ses tableaux, il appose son nom à l'intérieur de ses vêtements grâce à une griffe imprimée. Chaque création devient ainsi identifiable et porte la signature de son auteur.
-                        Le couturier n'est désormais plus considéré comme un simple artisan chargé d'exécuter les commandes, mais comme un véritable artiste, reconnu pour son style, son imagination et son savoir-faire.
-                        Avec Worth, le vêtement acquiert une nouvelle dimension : il devient une création originale, associée à l'identité et à la réputation d'une maison de couture.
+                    <p>
+                        L'une des grandes innovations de Worth réside dans la reconnaissance du créateur à travers ses œuvres. À l'image d'un peintre qui signe ses tableaux, il appose son nom à l'intérieur de ses vêtements grâce à une <a href="#def-griffe">griffe</a> imprimée. Chaque création devient ainsi identifiable et porte la signature de son auteur. Le vêtement acquiert une nouvelle dimension : il devient une création originale, associée à l'identité et à la réputation d'une maison de couture.
                     </p>
 
                     <h5>Les mannequins vivants et les premiers défilés</h5>
-                    <p>Worth transforme également la manière de présenter les vêtements. Il fait porter ses créations par des femmes, parfois appelées « sosies », qui les présentent directement à ses clientes dans les salons de sa maison.
-                        Cette mise en mouvement permet d'observer les vêtements autrement : les volumes, les matières, les proportions et le tombé des étoffes prennent vie sur le corps.
-                        Les clientes peuvent ainsi apprécier les modèles avant de passer commande. Cette pratique constitue l'une des premières formes de présentation sur mannequins vivants et préfigure les défilés de mode modernes ainsi que le métier de mannequin.
+                    <p>
+                        Worth transforme également la manière de présenter les vêtements. Il fait porter ses créations par des femmes, parfois appelées <q>sosies</q> , qui les présentent directement à ses clientes dans les salons de sa maison. Cette mise en mouvement permet d'observer les volumes, les matières, les proportions et le tombé des étoffes sur le corps. Cette pratique constitue l'une des premières formes de présentation sur mannequins vivants et préfigure les défilés de mode modernes ainsi que le métier de mannequin.
                     </p>
-
 
                     <h5>Worth et la transformation de la silhouette féminine</h5>
-
-                    <p>Charles Frederick Worth ne se distingue pas uniquement par ses méthodes de création et de présentation : il participe également à faire évoluer la silhouette féminine.
-                        Il est notamment associé au remplacement progressif de la crinoline traditionnelle par une nouvelle structure qui modifie la répartition des volumes de la robe. La silhouette devient moins volumineuse sur le devant et davantage projetée vers l'arrière, annonçant la tournure qui caractérisera la mode des années 1870.
-                        Cette évolution marque une étape importante dans l'histoire du vêtement féminin et illustre la capacité de Worth à accompagner et influencer les transformations de son époque.
+                    <p>
+                        Charles Frederick Worth participe également à faire évoluer la silhouette féminine. Il est notamment associé au remplacement progressif de la crinoline traditionnelle par une nouvelle structure qui modifie la répartition des volumes de la robe. La silhouette devient moins volumineuse sur le devant et davantage projetée vers l'arrière, annonçant la <a href="#def-tournure">tournure</a> qui caractérisera la mode des années 1870.
                     </p>
 
-                    <h5 class="créations-Worth">Les créations emblématiques de Charles Frederick Worth </h5>
+                    <h5>La transmission familiale : de Charles Frederick Worth à Jean-Philippe Worth</h5>
+                    <p>
+                        À partir de 1875, Jean-Philippe Worth rejoint la maison de couture de son père en tant qu'assistant. À la mort de Charles Frederick Worth en 1895, Jean-Philippe prend la direction artistique de la maison et devient le principal créateur. Il poursuit l'héritage de son père en réalisant des robes richement ornées, caractérisées par des garnitures complexes, des textiles exclusifs et un travail minutieux des détails.
+                    </p>
+                    <p>
+                        La maison Worth continue alors d'habiller les familles royales, les personnalités influentes et les grandes figures de la haute société internationale. Toutefois, au tournant du XXe siècle, les silhouettes et les tendances évoluent. Vers 1910, Jean-Philippe Worth réduit progressivement son activité créative aux commandes les plus importantes et confie une partie de la création à son neveu, Jean-Charles Worth, avant de se retirer après la Première Guerre mondiale. La maison poursuit son activité sous plusieurs générations de descendants pendant la première moitié du XXe siècle.
+                    </p>
+                    <p>
+                        À la fin des années 1980 et dans les années 1990, la mode connaît une nouvelle mutation majeure : les défilés prennent une dimension spectaculaire, les mannequins acquièrent une notoriété internationale et le <a href="#def-pret-a-porter">prêt-à-porter</a> se développe parallèlement à la haute couture. Cette ère médiatique s'inscrit directement dans l'héritage des innovations initiées par Charles Frederick Worth au siècle précédent.
+                    </p>
 
-                    <h6>La crinoline à devant plat : vers une nouvelle silhouette</h6>
+                    <h5>Les créations emblématiques de la maison Worth</h5>
+                    <div class="galerie-creations">
+                        <article class="carte-creation">
+                            <h6>La crinoline à devant plat : vers une nouvelle silhouette</h6>
+                            <p>
+                                La crinoline à devant plat, également appelée crinoline elliptique, constitue une évolution majeure de la silhouette féminine autour des années 1865–1868.
+                            </p>
+                            <figure class="image-creation">
+                                <img src="images/crinoline-elliptique.jpeg" alt="Robe avec crinoline à devant plat créée autour de 1865">
+                            </figure>
+                        </article>
 
-                    <p>La crinoline à devant plat, également appelée crinoline elliptique, constitue une évolution majeure de la silhouette féminine autour des années 1865-1868.</p>
+                        <article class="carte-creation">
+                            <h6>La robe à transformation de la maison Worth et Bobergh</h6>
+                            <p>
+                                Imaginée entre 1866 et 1868, elle se distingue par son système de corsages interchangeables, permettant de passer d’une tenue de jour à une silhouette de soirée grâce à une seule et même jupe.
+                            </p>
+                            <figure class="image-creation">
+                                <img src="images/robe-transformation.jpg" alt="Robe à transformation à corsages interchangeables de la maison Worth et Bobergh">
+                            </figure>
+                        </article>
 
-                     <div class="image-crinoline-plat">
-                    <img src="images/crinoline-elliptique.jpeg" alt="crinoline-elliptique">
+                        <article class="carte-creation">
+                            <h6>La robe du soir de la maison Worth : une œuvre d'art textile</h6>
+                            <p>
+                                Les robes du soir conçues par Charles Frederick Worth illustrent parfaitement sa vision artistique de la mode.
+                            </p>
+                            <figure class="image-creation">
+                                <img src="images/Robe-soir.jpg" alt="Robe du soir richement ornée signée Charles Frederick Worth">
+                            </figure>
+                        </article>
+                    </div>
                 </div>
 
+            </section>
 
-
-
-
-
-
-
-
-
-
+            <section id="1900-1930" class="section-periode">
+                
+                <div class="introduction-periode">
+                    <h3>1900 – 1930 : La naissance de la mode moderne et l'âge d'or de la haute couture</h3>
+                    <h4>Le début du XXe siècle : vers une silhouette plus libre</h4>
+                    <p>
+                        Au début du XXe siècle, la mode féminine reste marquée par la silhouette de la Belle Époque. Le corset impose une taille extrêmement cintrée, tandis que les jupes et les manches contribuent à dessiner une silhouette complexe. Progressivement, de nouvelles influences artistiques et culturelles viennent bouleverser ces codes et ouvrent la voie à une mode plus moderne.
+                    </p>
+                    <p>
+                        L'exotisme et les influences orientales jouent un rôle important dans cette transformation. Le <a href="#def-japonisme">japonisme</a> inspire notamment les créateurs dans leurs formes, leurs motifs et leurs volumes. En 1903, Paul Poiret propose un manteau inspiré du kimono, dont la coupe droite rompt avec la silhouette corsetée et baleinée de la Belle Époque. Il poursuit ses recherches en puisant dans différentes cultures, notamment à travers les burnous, les djellabas, les manteaux d'Asie centrale, les broderies et les galons folkloriques.
+                    </p>
+                    <p>
+                        En 1907, la silhouette commence également à évoluer vers des lignes plus simples. Les chapeaux prennent de l'ampleur et se parent de fleurs et de plumes, tandis que les accessoires, comme les ombrelles et les éventails, restent indispensables à l'élégance féminine.
+                    </p>
                 </div>
 
-            </div>
+              
+                <div class="bloc-biographie">
+                    <h4>Paul Poiret : libérer la silhouette et renouveler les codes</h4>
+                    <p>
+                        Au début du XXe siècle, Paul Poiret contribue à libérer les femmes des contraintes du corset et transforme profondément la silhouette féminine. Surnommé <q>Le Magnifique</q>, il privilégie les coupes fluides, les vêtements plus légers et les formes droites, rompant progressivement avec la silhouette en S caractéristique de la Belle Époque.
+                    </p>
+                    <p>
+                        Il raccourcit certaines robes, laisse apparaître les chevilles et propose des vêtements qui favorisent davantage la liberté de mouvement. Il crée notamment la jupe-culotte et développe une silhouette plus droite, en I, qui annonce les évolutions de la mode des années 1920.
+                    </p>
+                    <p>
+                        Ses créations sont marquées par un goût pour l'exotisme et les inspirations orientales, puisant notamment dans les <em>Mille et Une Nuits</em> et les costumes russes. Il habille des personnalités du monde du spectacle, comme Arletty, Isadora Duncan ou Mistinguett, ainsi que des clientes issues de la bourgeoisie. Son approche novatrice participe à la transformation de la mode féminine et ouvre la voie à une conception plus moderne du vêtement, dans laquelle le confort, la liberté et l'esthétique prennent une place nouvelle.
+                    </p>
 
-        </section>
+                    <h4>1910–1914 : les premières transformations de la haute couture</h4>
+                    <p>
+                        En 1910, la structuration professionnelle du secteur franchit une nouvelle étape avec la séparation de la couture et de la confection au sein de deux organisations distinctes. La haute couture se développe autour de maisons prestigieuses, parmi lesquelles Lanvin, Vionnet, Patou, Chanel, Molyneux, Lelong et Schiaparelli.
+                    </p>
+                    <p>
+                        La clientèle s'internationalise et les femmes de la haute société, mais aussi des clientes américaines, européennes et sud-américaines, viennent à Paris découvrir les collections et commander des garde-robes complètes. Les défilés, présentés sur des mannequins vivants, deviennent progressivement des événements de présentation et de promotion des créations. Paris s'affirme comme la capitale internationale de la mode.
+                    </p>
+                    <p>
+                        Cette période est également marquée par l'ouverture de la maison Chanel. En 1910, Gabrielle Chanel ouvre une boutique de chapeaux au 21, rue Cambon, sous l'enseigne Chanel Modes. En 1913, elle ouvre une boutique à Deauville et propose des vêtements en jersey, une matière jusqu'alors principalement utilisée pour les sous-vêtements masculins. Cette démarche contribue à renouveler la garde-robe féminine en privilégiant le confort et la liberté de mouvement.
+                    </p>
 
+                    <h4>La Première Guerre mondiale : une mode en transformation</h4>
+                    <p>
+                        La Première Guerre mondiale bouleverse profondément la société et les habitudes vestimentaires. Les contraintes matérielles, les changements dans la vie quotidienne et l'évolution du rôle des femmes favorisent progressivement des vêtements plus fonctionnels.
+                    </p>
+                    <p>
+                        Les silhouettes deviennent plus simples et les lignes s'éloignent progressivement des formes contraignantes du début du siècle. La mode accompagne les transformations sociales et prépare l'apparition d'une nouvelle figure féminine : celle d'une femme plus active, qui revendique davantage de liberté dans ses mouvements et dans son apparence.
+                    </p>
+
+                    <h4>Les années 1920 : les Années folles et la garçonne</h4>
+                    <p>
+                        Après la guerre, les années 1920 marquent une période de renouveau. La silhouette féminine se transforme radicalement : le corset recule, la taille descend sur les hanches et les robes adoptent une ligne droite, tubulaire, qui efface les formes. La longueur des jupes raccourcit progressivement jusqu'au genou vers 1925.
+                    </p>
+                    <p>
+                        La garçonne devient l'image emblématique de cette décennie. Les femmes portent les cheveux courts, adoptent le chapeau cloche, se maquillent et revendiquent une apparence moderne. Elles s'intéressent au sport, aux voyages, à la danse et aux loisirs. Les vêtements doivent désormais accompagner ces nouvelles activités et offrir davantage de confort.
+                    </p>
+                    <p>
+                        La robe chemise, popularisée par Paul Poiret dès 1911, devient particulièrement représentative de cette évolution. Facile à porter et à confectionner, elle se décline dans des matières luxueuses pour le soir, comme la mousseline, le lamé ou les tissus richement décorés. Les robes de soirée se parent de franges, de perles, de sequins et de broderies, accompagnant les mouvements du Charleston et des nouvelles danses. L'Art déco influence également la mode, avec ses formes géométriques, ses lignes épurées et ses contrastes de couleurs.
+                    </p>
+
+                    <h4>Coco Chanel : une élégance moderne et fonctionnelle</h4>
+                    <p>
+                        Gabrielle Chasnel, dite Coco Chanel, devient l'une des figures incontournables de la mode des années 1920. Elle défend une mode qui libère le corps féminin et privilégie des vêtements faciles à porter au quotidien, aussi bien en ville qu'à la mer ou à la campagne.
+                    </p>
+                    <p>
+                        Avant-gardiste, elle s'inspire du vestiaire masculin qu'elle réinterprète pour les femmes. Les vestes, les tailleurs, les matières souples et les coupes simples participent à la création d'une nouvelle élégance, moins contraignante et davantage adaptée au mode de vie moderne. Le jersey devient l'une des matières emblématiques de son style.
+                    </p>
+                    <p>
+                        Ses créations séduisent les femmes les plus audacieuses, malgré les conventions qu'elles bousculent. Chanel propose également des robes du soir raffinées, réalisées dans des matières luxueuses comme la soie et le crêpe de Chine, et agrémentées de bijoux et d'accessoires. Son approche contribue à faire évoluer la conception de la féminité dans la mode : l'élégance ne repose plus uniquement sur l'ornement et la sophistication, mais également sur la simplicité, le confort et l'assurance.
+                    </p>
+
+                    <h4>Les grandes maisons de couture des années 1920</h4>
+                    <p>
+                        Jean Patou développe également une mode moderne, notamment à travers les vêtements de sport. Ses créations pour la joueuse de tennis Suzanne Lenglen participent à l'évolution du vêtement sportif féminin et à l'association entre élégance et fonctionnalité. Jeanne Lanvin se distingue par son goût pour les broderies et les créations raffinées, tandis que Madeleine Vionnet révolutionne la construction des vêtements grâce à ses coupes et à son travail du <a href="#def-biais">biais</a>, qui permettent de créer des robes fluides épousant le corps sans corset.
+                    </p>
+                    <p>
+                        Dans les années 1920, Paul Poiret doit également faire face à la concurrence croissante de couturiers comme Madeleine Vionnet, Lucien Lelong et Robert Piguet, dont les créations témoignent du renouvellement des styles et des techniques. Les maisons Callot Sœurs, Jeanne Paquin et d'autres couturiers contribuent également à la richesse de la haute couture parisienne. Malgré l'évolution vers des vêtements plus simples, la haute couture demeure un secteur particulièrement prestigieux.
+                    </p>
+
+                    <h4>1929–1930 : vers une nouvelle silhouette</h4>
+                    <p>
+                        La crise économique de 1929 marque un tournant dans l'industrie de la mode. La clientèle américaine, particulièrement importante pour les maisons parisiennes, réduit ses achats, tandis que les difficultés économiques et les taxes douanières freinent les exportations.
+                    </p>
+                    <p>
+                        La silhouette féminine évolue également. Après les lignes droites et les tailles abaissées des années 1920, les robes s'allongent et retrouvent progressivement une taille plus marquée. Les coupes deviennent plus fluides et mettent davantage en valeur les formes naturelles du corps. Les inspirations néoclassiques se développent, avec des drapés et des silhouettes évoquant l'Antiquité. Le noir, autrefois associé au deuil, devient une couleur emblématique de l'élégance, tandis que le cinéma diffuse une image glamour de la femme à travers les actrices hollywoodiennes.
+                    </p>
+                </div>
+
+            </section>
+
+           
+            <section id="1940-1960" class="section-periode">
+
+                <div class="introduction-periode">
+                    <h3>1940 – 1960 : De la guerre à la prospérité, une révolution dans la mode</h3>
+                    <h4>1940–1945 : la mode bouleversée par la Seconde Guerre mondiale</h4>
+                    <p>
+                        La décennie 1940 débute dans un contexte particulièrement difficile avec le déclenchement de la Seconde Guerre mondiale en septembre 1939. En France, l'Occupation allemande à partir de 1940 bouleverse profondément la vie quotidienne. L'économie est tournée vers l'effort de guerre, les ressources sont limitées et les matières premières, notamment les textiles, sont rationnées.
+                    </p>
+                    <p>
+                        La mode devient alors beaucoup plus sobre et fonctionnelle. Les vêtements sont conçus pour durer, avec des coupes simples, moins de tissu et des couleurs discrètes. Les épaules carrées, inspirées des uniformes militaires, deviennent caractéristiques de la silhouette féminine. Les femmes doivent faire preuve d'ingéniosité pour continuer à s'habiller : elles recyclent leurs anciens vêtements, transforment des rideaux en robes et réparent leurs tissus.
+                    </p>
+                    <p>
+                        Les bas en nylon deviennent presque introuvables, car les matières utilisées pour leur fabrication sont réquisitionnées à des fins militaires. Certaines femmes maquillent alors leurs jambes pour imiter le port de bas, allant jusqu'à dessiner une fausse couture à l'arrière du mollet. La mode est ainsi directement influencée par les contraintes de la guerre, mais elle témoigne aussi de la créativité et de la capacité d'adaptation des femmes.
+                    </p>
+                </div>
+
+                <div class="bloc-biographie">
+                    <h4>1945–1950 : la reconstruction et la reprise économique</h4>
+                    <p>
+                        À la fin de la guerre, en 1945, l'Europe doit se reconstruire. Progressivement, la production industrielle reprend, les matières premières redeviennent plus accessibles et la consommation se développe. Cette période marque le début d'une importante reprise économique, qui s'accélérera durant les années 1950 avec les Trente Glorieuses.
+                    </p>
+                    <p>
+                        Après plusieurs années de privation, la population aspire à retrouver une vie plus confortable. Cette envie de renouveau se traduit également dans la mode : les vêtements deviennent un symbole de liberté, de prospérité et d'espoir. C'est dans ce contexte que la haute couture parisienne renaît et retrouve progressivement son rayonnement international.
+                    </p>
+
+                    <h4>1947 : Christian Dior révolutionne la mode avec le New Look</h4>
+                    <p>
+                        En février 1947, le couturier Christian Dior présente sa première collection, qui marque un véritable tournant dans l'histoire de la mode. Baptisée <q>New Look</q> par Carmel Snow, rédactrice en chef du <em>Harper's Bazaar</em>, cette collection rompt radicalement avec les silhouettes austères des années de guerre.
+                    </p>
+                    <p>
+                        La silhouette féminine est transformée : la taille est extrêmement cintrée, les épaules arrondies, la poitrine mise en valeur et les jupes deviennent amples et longues, nécessitant une grande quantité de tissu. Cette esthétique célèbre le retour du luxe, de la féminité et de l'élégance, incarnant l'optimisme de l'après-guerre.
+                    </p>
+
+                    <h4>1950–1960 : l'âge d'or de la mode et de la consommation</h4>
+                    <p>
+                        Durant les années 1950, la reprise économique s'accélère. Les Trente Glorieuses apportent une amélioration du niveau de vie, le développement de l'industrie, l'essor de la publicité et l'apparition de nombreux nouveaux produits. La silhouette mise en avant se caractérise par une taille fine, des hanches marquées, des jupes volumineuses ou ajustées, des talons hauts et des accessoires sophistiqués. Paris redevient la capitale mondiale de la mode et ses créations sont portées par les stars du cinéma hollywoodien.
+                    </p>
+
+                    <h5>Les créateurs qui deviennent extrêmement populaires</h5>
+                    <p>Grâce à la reprise économique et au rayonnement de la haute couture, plusieurs grands couturiers deviennent des figures incontournables de la mode :</p>
+                    <ul class="liste-createurs">
+                        <li><strong>Christian Dior :</strong> il impose le New Look et transforme la silhouette féminine avec des tailles très marquées et des jupes volumineuses.</li>
+                        <li><strong>Pierre Balmain :</strong> il développe une élégance sophistiquée et luxueuse, appréciée par les célébrités et les femmes de la haute société.</li>
+                        <li><strong>Coco Chanel :</strong> elle revient sur le devant de la scène en 1954 avec une mode plus pratique et confortable, notamment son célèbre tailleur en tweed.</li>
+                        <li><strong>Hubert de Givenchy :</strong> il incarne une élégance raffinée et moderne, notamment grâce à ses créations portées par Audrey Hepburn.</li>
+                        <li><strong>Cristóbal Balenciaga :</strong> reconnu pour son architecture du vêtement, il repousse les limites des formes et des volumes.</li>
+                        <li><strong>Yves Saint Laurent :</strong> encore jeune dans les années 1950, il devient le successeur de Christian Dior en 1957 et prépare une nouvelle révolution stylistique à la fin de la décennie.</li>
+                    </ul>
+                </div>
+
+            </section>
+
+          
+            <section id="1970-1985" class="section-periode">
+
+                <div class="introduction-periode">
+                    <h3>1970 – 1985 : Entre liberté, extravagance et rébellion</h3>
+                    <h4>Les années 1970 : une mode libre, fluide et audacieuse</h4>
+                    <p>
+                        Après les années 1960, marquées par la démocratisation de la mode et l'émancipation des femmes, les années 1970 apportent davantage de liberté dans les formes, les matières et les styles. La mode devient plus fluide, légère et colorée, avec une grande diversité de motifs, notamment floraux et psychédéliques.
+                    </p>
+                    <p>
+                        Les vêtements accompagnent davantage les mouvements du corps. Les silhouettes sont souples, les matières confortables et les tenues nécessitent peu de structure. Les femmes adoptent progressivement les pantalons, les jeans et les costumes, affirmant une nouvelle liberté vestimentaire. Les pantalons pattes d'éléphant, les jupes bohèmes, les chaussures à plateforme, les ponchos et les cuissardes deviennent des pièces emblématiques de cette décennie.
+                    </p>
+                    <p>
+                        Les couleurs sont omniprésentes, avec des tons chauds, cuivrés et doux, tandis que les matières métalliques, comme le Lurex, apportent une touche lumineuse. La mode des années 1970 oscille ainsi entre naturel, confort, glamour et extravagance.
+                    </p>
+                </div>
+
+                <div class="bloc-biographie">
+                    <h4>Le disco : glamour, fête et expression de soi</h4>
+                    <p>
+                        Au début des années 1970, le disco apparaît dans les boîtes de nuit gays, latinos et afro-américaines. Mélangeant des influences latines, funk, soul et électro, ce mouvement musical devient rapidement un phénomène culturel et commercial.
+                    </p>
+                    <p>
+                        La mode disco se caractérise par des tenues spectaculaires et glamour : combinaisons brillantes, vêtements moulants, paillettes, matières métalliques et chaussures à plateforme. Le disco devient également un symbole de diversité et d'expression personnelle : la coiffure afro, les créoles, les turbans et les accessoires inspirés de différentes cultures deviennent des éléments marquants de cette esthétique, qui atteint son apogée en 1977 avec le film <em>Saturday Night Fever</em>.
+                    </p>
+
+                    <h4>Les créateurs qui redéfinissent la mode</h4>
+                    <p>
+                        À New York, Halston se distingue par ses créations minimalistes, fluides et confortables, incarnant une mode élégante et adaptée à la vie moderne. En 1972, Diane von Furstenberg crée la célèbre <a href="#def-wrap-dress">wrap dress</a>, une robe portefeuille qui se noue autour du corps et devient une pièce emblématique de l'émancipation féminine.
+                    </p>
+                    <p>
+                        En France, Yves Saint Laurent continue de représenter la haute couture parisienne avec ses collections inspirées des Ballets russes et de la vie des paysans, notamment <em>Rich Peasant</em>. Courrèges et Pierre Cardin poursuivent leurs explorations futuristes à travers les coupes et les matières, tandis qu'en Italie, les créations en maille de Missoni rencontrent un immense succès et Milan s'impose comme un centre majeur du prêt-à-porter.
+                    </p>
+
+                    <h4>1974–1985 : la mode théâtrale, futuriste et rebelle</h4>
+
+                    <h5>Thierry Mugler : une mode spectaculaire et futuriste</h5>
+                    <p>
+                        À partir des années 1970, Thierry Mugler développe une esthétique particulièrement audacieuse, créant des vêtements graphiques, structurés et sculpturaux qui transforment le corps en une silhouette puissante. En 1974, il fonde sa maison de couture et impose un style caractérisé par des épaules imposantes, des tailles extrêmement cintrées et des formes en sablier évoquant des super-héroïnes et des univers futuristes.
+                    </p>
+                    <p>
+                        Sa collection <em>Spirale futuriste</em> (automne-hiver 1979–1980) illustre cette vision avec des matières métalliques, des cuirs dorés et des sequins. Au début des années 1980, il utilise des matériaux inhabituels comme le PVC, le latex, le plexiglas et le chrome, et transforme ses défilés en véritables spectacles, notamment celui organisé en 1984 au Zénith de Paris pour les dix ans de sa marque, devant 6 000 spectateurs.
+                    </p>
+
+                    <h5>Vivienne Westwood : la mode punk et déconstruite</h5>
+                    <p>
+                        À Londres, au milieu des années 1970, Vivienne Westwood participe à l'émergence du mouvement punk. Avec Malcolm McLaren, elle développe une mode provocatrice et contestataire : vêtements déchirés, épingles à nourrice, fermetures éclair, chaînes, slogans et pièces inspirées du sadomasochisme. Le vêtement devient un moyen d'expression politique et de rébellion contre l'ordre établi.
+                    </p>
+                    <p>
+                        Le couple ouvre plusieurs boutiques à Londres, dont la boutique <em>SEX</em>, et habille notamment les Sex Pistols. En 1981, Vivienne Westwood présente son premier défilé, <em>Pirates</em>, marquant une évolution vers une mode davantage inspirée de l'histoire et des costumes, suivie par les collections <em>Savage</em>, <em>Punkature</em> et <em>Mini-Crini</em>.
+                    </p>
+                </div>
+
+            </section>
+
+            <section id="1990-2000" class="section-periode">
+
+                <div class="introduction-periode">
+                    <h3>1990 – 2000 : Entre minimalisme, extravagance et diversité des styles</h3>
+                    <h4>Les années 1990 : le rejet des excès et l'émergence de nouvelles tendances</h4>
+                    <p>
+                        Au début des années 1990, la mode opère une rupture avec l'exubérance des années 1980. Un mouvement appelé <q><a href="#def-antifashion">Antifashion</a></q> apparaît, marqué par un rejet du matérialisme et de l'ostentation. La mode se tourne vers des silhouettes plus épurées, minimalistes et conceptuelles, privilégiant la simplicité des formes et des matières.
+                    </p>
+                    <p>
+                        Cette période voit également émerger le grunge, inspiré notamment de la culture musicale, qui valorise une apparence décontractée, authentique et volontairement désordonnée. L'écologie, les inspirations ethniques et le retour à des matières plus naturelles influencent également les collections, tandis qu'à la fin de la décennie, une tendance bohème fait son apparition. En parallèle, le sportswear devient plus sophistiqué et les maisons italiennes imposent une mode colorée, sensuelle et glamour.
+                    </p>
+                </div>
+
+                <div class="bloc-biographie">
+                    <h4>Les créateurs qui marquent les années 1990</h4>
+                    <p>Cette décennie voit s'affirmer de nombreux créateurs aux univers très différents :</p>
+                    <ul class="liste-createurs">
+                        <li><strong>Azzedine Alaïa :</strong> il poursuit son travail sur la silhouette féminine et les vêtements ajustés.</li>
+                        <li><strong>Rei Kawakubo (Comme des Garçons) :</strong> elle propose une mode conceptuelle et provocatrice, notamment avec sa collection <q>à bosse</q> du printemps-été 1997.</li>
+                        <li><strong>Jean Paul Gaultier :</strong> il se distingue par ses collections audacieuses, comme <em>Les Rap-pieuses</em> en 1990 et <em>Tatouages</em>.</li>
+                        <li><strong>Yohji Yamamoto :</strong> il développe une mode inspirée de la couture française, avec des silhouettes travaillées et une esthétique singulière.</li>
+                        <li><strong>John Galliano et Alexander McQueen :</strong> ils apportent une dimension théâtrale, spectaculaire et provocatrice à travers leurs créations pour les grandes maisons de couture.</li>
+                        <li><strong>Martin Margiela :</strong> il privilégie une approche conceptuelle, déconstruite et expérimentale.</li>
+                        <li><strong>Tom Ford (Gucci) :</strong> il impose une vision sensuelle et reconnaissable de la mode, tout en développant une nouvelle approche du luxe et de son image.</li>
+                    </ul>
+                    <p>
+                        La décennie témoigne ainsi d'une opposition entre la sobriété minimaliste et le goût pour le faste, la provocation et les mises en scène spectaculaires.
+                    </p>
+
+                    <h4>La transformation de l'industrie du luxe</h4>
+                    <p>
+                        Les années 1990 sont également marquées par une transformation importante de l'industrie de la mode. La haute couture parisienne connaît des difficultés liées aux récessions économiques et à la diminution de sa clientèle, devant faire face à la concurrence du prêt-à-porter de luxe italien et du prêt-à-porter plus accessible développé par les marques américaines.
+                    </p>
+                    <p>
+                        Les maisons de couture, autrefois souvent indépendantes, sont progressivement intégrées à de grands groupes de luxe, comme LVMH ou Pinault-Printemps-Redoute. Les accessoires, notamment les sacs à main, prennent une place essentielle dans leur stratégie commerciale. La mode devient ainsi un secteur davantage structuré autour de grandes entreprises, où la création artistique doit aussi répondre à des enjeux commerciaux et économiques.
+                    </p>
+                </div>
+
+            </section>
+
+       
+            <aside id="glossaire" class="bloc-glossaire">
+                <h3>Glossaire</h3>
+                <dl>
+                    <dt id="def-antifashion">Antifashion</dt>
+                    <dd>Courant esthétique des années 1990 qui rejette les codes traditionnels du luxe ostentatoire au profit du minimalisme, du grunge et de la déconstruction.</dd>
+
+                    <dt id="def-biais">Coupe en biais</dt>
+                    <dd>Technique de coupe du tissu à 45 degrés par rapport au droit-fil, popularisée par Madeleine Vionnet, qui offre souplesse et fluidité au vêtement sans recourir au corset.</dd>
+
+                    <dt id="def-crinoline">Crinoline</dt>
+                    <dd>Jupon structuré par des cerceaux d'acier permettant de donner un large volume aux robes féminines au XIXe siècle.</dd>
+
+                    <dt id="def-griffe">Griffe</dt>
+                    <dd>Étiquette cousue à l'intérieur d'un vêtement portant le nom ou la signature du couturier ou de la maison de mode.</dd>
+
+                    <dt id="def-haute-couture">Haute couture</dt>
+                    <dd>Création de vêtements sur mesure réalisés à la main dans des ateliers spécialisés avec des matériaux d'exception.</dd>
+
+                    <dt id="def-japonisme">Japonisme</dt>
+                    <dd>Influence des arts et des costumes japonais (notamment le kimono) sur les créateurs occidentaux dès la fin du XIXe et le début du XXe siècle.</dd>
+
+                    <dt id="def-new-look">New Look</dt>
+                    <dd>Silhouette lancée par Christian Dior en 1947, caractérisée par une taille très cintrée, des épaules arrondies et une jupe ample et longue.</dd>
+
+                    <dt id="def-pret-a-porter">Prêt-à-porter</dt>
+                    <dd>Production de vêtements en série selon des tailles standardisées, par opposition au sur-mesure de la haute couture.</dd>
+
+                    <dt id="def-tournure">Tournure</dt>
+                    <dd>Structure placée sous la jupe à l'arrière de la taille pour accentuer le volume du dos de la robe dans les années 1870–1880.</dd>
+
+                    <dt id="def-wrap-dress">Wrap dress</dt>
+                    <dd>Robe portefeuille en jersey créée par Diane von Furstenberg en 1972, qui se croise sur le devant et se noue à la taille.</dd>
+                </dl>
+            </aside>
 
         </article>
     </main>
 
-
-
-       <footer>
-        <p>Réalisé par Lina Otsmane et Alyson Hu — Projet Web Fashion bible 2026</p>
+    <footer class="text-center py-4">
+        <p>Réalisé par Lina Otsmane et Alyson Hu — Projet Web Fashion Bible 2026</p>
     </footer>
-    
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
