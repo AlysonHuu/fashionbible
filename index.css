@@ -585,15 +585,27 @@ header .dropdown-item:focus {
 .intro-classement a:hover {
     text-decoration: underline;
 }
-/* Lipstick Index */
-.lipstick-illustration svg {
+
+/* TRENDS */
+#trends .titre-article {
+    min-height: 3em;
+    text-align: left;
+    color: blueviolet;
+}
+#trends .image-article img,
+#trends .image-article svg {
     display: block;
     width: 100%;
-    height: auto;
-    aspect-ratio: 5 / 4;
-#trends .case-article {
-    display: flex;
-    flex-direction: column;
+    height: 300px;
+}
+#trends .image-article img {
+    object-fit: cover;
+}
+#trends .image-article figcaption {
+    min-height: 3em;
+    text-align: left;
+    font-size: 0.85rem;
+    color: #1a1a1a;
 }
 #trends .case-article .btn {
     margin-top: auto;
