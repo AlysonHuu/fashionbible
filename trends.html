@@ -94,9 +94,62 @@ itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
 
 <h3 class="titre-article" itemprop="headline"> Quand le rouge à lèvres raconte les crises économiques </h3>
 
-<figure class="image-article">
-    <img src="images/lipstick-index.jpg" class="img-fluid" alt="Rouge à lèvres illustrant la consommation de produits cosmétiques" itemprop="image" loading="lazy"> <figcaption class="small"> Le rouge à lèvres, symbole du luxe accessible. </figcaption>
-</figure>
+
+<!-- Dégradés du rouge à lèvres -->
+<defs>
+
+    <linearGradient id="lipstick-metal"
+                    x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#777777"/>
+        <stop offset="40%" stop-color="#eeeeee"/>
+        <stop offset="65%" stop-color="#cccccc"/>
+        <stop offset="100%" stop-color="#777777"/>
+    </linearGradient>
+
+    <linearGradient id="lipstick-red"
+                    x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#610c22"/>
+        <stop offset="45%" stop-color="#bd2440"/>
+        <stop offset="100%" stop-color="#750d20"/>
+    </linearGradient>
+
+    <linearGradient id="lipstick-black"
+                    x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#101014"/>
+        <stop offset="40%" stop-color="#424247"/>
+        <stop offset="100%" stop-color="#08080b"/>
+    </linearGradient>
+
+</defs>
+
+<!-- Dessin vectoriel du rouge à lèvres -->
+<g transform="translate(326 185) rotate(-40)">
+
+    <!-- Raisin du rouge à lèvres -->
+    <path d="M0 0 Q13 -20 36 -20
+             L76 -20 L76 20 L30 20
+             Q12 14 0 0 Z"
+          fill="url(#lipstick-red)"/>
+
+    <!-- Partie métallique -->
+    <rect x="69" y="-25"
+          width="85" height="50"
+          rx="3"
+          fill="url(#lipstick-metal)"/>
+
+    <!-- Tube noir -->
+    <rect x="143" y="-28"
+          width="111" height="56"
+          rx="5"
+          fill="url(#lipstick-black)"/>
+
+    <!-- Détails métalliques -->
+    <path d="M109 -25 V25 M140 -25 V25"
+          stroke="#555555"
+          stroke-width="1.5"/>
+
+</g>
+
 
 <p class="small"> Économie · Beauté · Consommation </p>
 
