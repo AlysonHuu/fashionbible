@@ -1375,213 +1375,37 @@ header .dropdown-item:focus {
     text-decoration: underline;
 }
 
-@media (max-width: 640px) {
-    .case-principale {
-        min-width: 0;
-        gap: 8px;
-        overflow-wrap: anywhere;
+/* TRENDS */
+#trends .case-article {
+    min-width: 0;
+}
+#trends .titre-article {
+    min-height: 4.05em;
+    text-align: left;
+    color: blueviolet;
+}
+#trends .image-article {
+    width: 100%;
+}
+#trends .image-article img,
+#trends .image-article svg {
+    display: block;
+    width: 100%;
+    height: 300px;
+}
+#trends .image-article img {
+    object-fit: cover;
+}
+#trends .image-article figcaption {
+    min-height: 3em;
+    text-align: left;
+}
+#trends .case-article .btn {
+    margin-top: auto;
+}
+@media (max-width: 767.98px) {
+    #trends .titre-article,
+    #trends .image-article figcaption {
+        min-height: 0;
     }
-
-    .case-evolution {
-        width: auto;
-        min-width: 56px;
-    }
-}
-
-/* Présentation de glossaire.html, bibliotheque.html et mentions.html */
-
-.page-glossaire,
-.page-bibliographie,
-.page-mentions {
-    box-sizing: border-box;
-    width: 94%;
-    max-width: 760px;
-    margin: 32px auto;
-    padding: 24px;
-    border: 1px solid #d7cadf;
-    border-radius: 16px;
-    background-color: #fffdfa;
-}
-
-.page-glossaire h1,
-.page-bibliographie h1,
-.page-mentions h1 {
-    margin-top: 0;
-    color: #642da1;
-    font-family: 'Chakra Petch', sans-serif;
-}
-
-/* Glossaire: glossaire.html */
-
-.page-glossaire dt {
-    scroll-margin-top: 20px;
-    color: #642da1;
-    font-weight: 700;
-}
-
-.page-glossaire dd {
-    margin: 4px 0 18px;
-    line-height: 1.5;
-}
-
-.page-glossaire dt:target {
-    background-color: #eee3f6;
-}
-
-.source-definition {
-    display: block;
-    margin-top: 4px;
-    color: #554861;
-}
-
-.source-definition a,
-.liste-sources a {
-    color: #642da1;
-}
-
-.liste-sources li {
-    margin-bottom: 8px;
-}
-
-.ancien-lien-glossaire a {
-    color: #642da1;
-}
-
-/* Lien de secours pour les anciennes adresses du glossaire. */
-.ancien-lien-glossaire {
-    display: none;
-    margin: 24px auto;
-    text-align: center;
-}
-
-.ancien-lien-glossaire:target {
-    display: block;
-}
-
-.retour-lecture {
-    position: fixed;
-    right: 16px;
-    bottom: 16px;
-    padding: 10px 16px;
-    background-color: #642da1;
-    color: white;
-    border: 0;
-    border-radius: 8px;
-    cursor: pointer;
-}
-
-/* Bibliothèque: bibliotheque.html */
-
-/* Références  Zotero */
-.page-bibliographie .csl-bib-body {
-    line-height: 1.35;
-    margin-left: 32px;
-    text-indent: -32px;
-}
-
-.page-bibliographie .csl-entry {
-    margin-bottom: 16px;
-    overflow-wrap: anywhere;
-}
-
-.page-bibliographie .csl-entry a {
-    color: #642da1;
-}
-
-/* Mentions légales: mentions.html */
-
-.page-mentions a {
-    color: #642da1;
-}
-
-.page-mentions section {
-    margin-top: 24px;
-}
-
-.page-mentions h2 {
-    color: #642da1;
-    font-size: 22px;
-}
-
-/* Archives: archive.html */
-
-article[itemtype="https://schema.org/CollectionPage"] > .titre-page,
-.intro-archives,
-.maison {
-    max-width: 1100px;
-    margin: 40px auto;
-    padding: 0 30px;
-}
-
-article[itemtype="https://schema.org/CollectionPage"] > .titre-page {
-    font-family: 'Chakra Petch', sans-serif;
-    color: blueviolet;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-}
-
-.intro-archives {
-    margin-top: 0;
-    font-family: 'Chakra Petch', sans-serif;
-}
-
-.maison h2 {
-    font-family: 'Chakra Petch', sans-serif;
-    color: blueviolet;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    border-bottom: 2px solid blueviolet;
-    padding-bottom: 0.4rem;
-    margin-bottom: 1.5rem;
-}
-
-.sommaire-archives ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem 1.2rem;
-    list-style: none;
-    padding: 0;
-    margin: 1.5rem 0 0;
-}
-
-.sommaire-archives a {
-    font-family: 'Chakra Petch', sans-serif;
-    font-weight: 600;
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: blueviolet;
-}
-
-.sommaire-archives a:hover {
-    color: #1a1a1a;
-}
-
-.defile {
-    background-color: #079bb9;
-    color: #ffffff;
-    font-family: 'Chakra Petch', sans-serif;
-    border-radius: 15px;
-    overflow: hidden;
-}
-
-.defile video {
-    display: block;
-    background: #000;
-    aspect-ratio: 16 / 9;
-}
-
-.defile .corps {
-    padding: 1rem;
-}
-
-.defile h3 {
-    font-weight: 700;
-}
-
-.defile .infos {
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
 }
