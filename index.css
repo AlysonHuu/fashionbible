@@ -1677,16 +1677,6 @@ article[itemtype="https://schema.org/CollectionPage"] > .titre-page {
     color: #502478;
 }
 
-.graphique-trends .lien-donnees {
-    display: inline-block;
-    margin-top: 15px;
-    font-size: 0.75rem;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    text-decoration: none;
-    border-bottom: 1px solid #502478;
-}
-
 .graphique-trends a:hover {
     color: #8a2be2;
 }
