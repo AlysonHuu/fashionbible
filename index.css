@@ -1,3 +1,4 @@
+/* Styles communs à toutes les pages */
 
 :root {
     --bs-body-bg: rgb(245, 236, 156);
@@ -7,7 +8,7 @@
 
 body, p, li, a, figcaption,dl,dt,dd,button {
     font-family: 'Chakra Petch', sans-serif;
-    
+
 }
 header h1 {
     font-family: 'Chakra Petch', sans-serif !important;
@@ -15,8 +16,35 @@ header h1 {
     font-weight: 700;
 }
 
-/*ACCUEIL*/
+/* Titres des pages Timeline, Latest, Rankings et Archives */
+.titre-page {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 30px;
+    text-align: left;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 700;
+    color: blueviolet;
+}
 
+/* Backgrounds de  index.html, glossaire.html, bibliotheque.html, mentions.html */
+
+.page-accueil {
+    margin: 0;
+    background: #fffebc;
+}
+
+.page-accueil *,
+.page-accueil *::before,
+.page-accueil *::after {
+    box-sizing: border-box;
+}
+
+.page-accueil p {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Navigation de toutes les pages — les classes fb- servent dans archive.html */
 
 header nav,header .nav-link,header .dropdown-menu, header .dropdown-item {
     font-family: 'Chakra Petch', sans-serif !important;
@@ -28,7 +56,6 @@ header .nav-item.dropdown {
     position: relative !important;
 }
 
-
 header .dropdown-menu.show {
     display: block !important;
     position: absolute !important;
@@ -36,7 +63,7 @@ header .dropdown-menu.show {
     left: 0 !important;
     margin-top: 0 !important;
     min-width: 240px;
-    width: max-content; 
+    width: max-content;
     max-width: 320px;
     border-radius: 0 !important;
     background-color: #1c1c1c !important;
@@ -44,7 +71,6 @@ header .dropdown-menu.show {
     padding: 0 !important;
     z-index: 1050;
 }
-
 
 header .dropdown-menu li {
     display: block !important;
@@ -54,7 +80,7 @@ header .dropdown-menu li {
 header .dropdown-item {
     display: block !important;
     width: 100% !important;
-    white-space: normal; 
+    white-space: normal;
     color: blueviolet !important;
     font-family: 'Chakra Petch', sans-serif !important;
     font-weight: 600;
@@ -68,11 +94,400 @@ header .dropdown-item:focus {
     color: rgb(252, 247, 200) !important;
 }
 
+.entete-site,
+.fb-header,
+.page-accueil {
+    color: #271b30;
+}
 
+.entete-site,
+.fb-header {
+    position: relative;
+    z-index: 5;
+    padding: 18px 3% 0;
+}
 
+.lien-evitement,
+.fb-skip,
+.texte-masque {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
 
-/*TIMELINE*/
+.lien-evitement:focus,
+.fb-skip:focus {
+    z-index: 10;
+    top: 8px;
+    left: 8px;
+    width: auto;
+    height: auto;
+    padding: 12px 16px;
+    clip-path: none;
+    color: white;
+    background: #642da1;
+}
 
+.menu-principal,
+.fb-nav {
+    width: 100%;
+    max-width: 1328px;
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4px 16px;
+    box-sizing: border-box;
+    padding: 6px 24px;
+    border: 1px solid #d7cadf;
+    border-radius: 22px;
+    background:  #fffebc;
+}
+
+.entete-site .nom-site,
+.fb-header .fb-wordmark,
+.menu-principal .lien-menu,
+.menu-principal summary,
+.fb-nav summary {
+    font-family: 'Chakra Petch', sans-serif;
+    color: #271b30;
+    font-weight: 700;
+}
+
+.entete-site .nom-site,
+.fb-header .fb-wordmark {
+    padding: 8px 3px;
+    font-size: 30px;
+    letter-spacing: -.055em;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.menu-principal ul,
+.fb-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-principal .rubriques-menu,
+.fb-nav .fb-nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px 12px;
+}
+
+.menu-principal summary,
+.fb-nav summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+.menu-principal summary::-webkit-details-marker,
+.fb-nav summary::-webkit-details-marker {
+    display: none;
+}
+
+.menu-principal summary,
+.fb-nav summary,
+.menu-principal .lien-menu {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 44px;
+    padding: 4px 6px;
+    font-size: 14px;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.menu-principal .lien-menu {
+    text-decoration: none;
+}
+
+.menu-principal summary::after,
+.fb-nav summary::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    flex: none;
+}
+
+.menu-principal details[open] > summary,
+.fb-nav details[open] > summary,
+.menu-principal summary:hover,
+.fb-nav summary:hover,
+.menu-principal .lien-menu:hover,
+.menu-principal .lien-menu[aria-current="page"] {
+    color: #642da1;
+    text-decoration: underline;
+    text-underline-offset: .35em;
+}
+
+.menu-principal details[open] > summary::after,
+.fb-nav details[open] > summary::after {
+    transform: translateY(2px) rotate(225deg);
+}
+
+.panneau-menu,
+.fb-panel {
+    position: absolute;
+    z-index: 2;
+    top: 100%;
+    right: 0;
+    left: 0;
+    margin-top: 9px;
+    display: flex;
+    align-items: start;
+    gap: 30px;
+    box-sizing: border-box;
+    max-height: 70vh;
+    overflow: auto;
+    padding: 32px;
+    border: 1px solid #d7cadf;
+    border-radius: 22px;
+    background:  #fffebc;
+    box-shadow: 0 20px 44px rgba(39, 27, 48, 0.16);
+}
+
+/* Sur les anciens navigateurs, le menu se ferme sans animation. */
+@supports not selector(details::details-content) {
+    .menu-principal details:not([open]) > .panneau-menu,
+    .fb-nav details:not([open]) > .fb-panel {
+        display: none;
+    }
+}
+
+@supports selector(details::details-content) {
+ 
+    .menu-principal details::details-content,
+    .fb-nav details::details-content {
+        content-visibility: visible;
+    }
+
+    .panneau-menu,
+    .fb-panel {
+       
+        clip-path: inset(0 -48px 100%);
+        visibility: hidden;
+        pointer-events: none;
+        interactivity: inert;
+        transition: clip-path 300ms ease, visibility 0s 300ms;
+    }
+
+    .menu-principal details[open] > .panneau-menu,
+    .fb-nav details[open] > .fb-panel {
+        z-index: 3;
+        clip-path: inset(-48px);
+        visibility: visible;
+        pointer-events: auto;
+        interactivity: auto;
+        transition-delay: 0s;
+    }
+}
+
+.liens-menu,
+.fb-menu-links {
+    flex: 1 1 352px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+}
+
+.liens-menu > div,
+.fb-menu-links > div {
+    flex: 1 1 144px;
+}
+
+.menu-principal .titre-groupe,
+.fb-nav .fb-menu-label {
+    margin: 0 0 7px;
+    color: #642da1;
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.liens-menu a,
+.fb-menu-links a,
+.liens-menu li,
+.fb-menu-links li,
+.menu-principal .note-menu,
+.fb-nav .fb-menu-note,
+.apercu-article span,
+.fb-preview span {
+    color: #271b30;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.liens-menu li,
+.fb-menu-links li {
+    padding: 5px 0;
+}
+
+.liens-menu a,
+.fb-menu-links a {
+    text-underline-offset: .2em;
+}
+
+.liens-menu a:hover,
+.fb-menu-links a:hover,
+.liens-menu [aria-current="page"],
+.fb-menu-links [aria-current="page"] {
+    color: #642da1;
+}
+
+.menu-principal .note-menu,
+.fb-nav .fb-menu-note {
+    margin: 8px 0 0;
+    color: #554861;
+}
+
+.apercus-menu,
+.fb-previews {
+    flex: 1 1 448px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+}
+
+.apercu-article,
+.fb-preview {
+    display: grid;
+    align-content: start;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.apercu-article img,
+.fb-preview img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    border-radius: 12px;
+    object-fit: cover;
+    background: #eee3f6;
+}
+
+.apercu-article span,
+.fb-preview span {
+    font-weight: 700;
+}
+
+.apercu-article:hover span,
+.fb-preview:hover span {
+    text-decoration: underline;
+}
+
+.entete-site :focus-visible,
+.fb-header :focus-visible,
+.page-accueil a:focus-visible,
+.page-accueil summary:focus-visible {
+    outline: 2px solid #642da1;
+    outline-offset: 3px;
+}
+
+@media (max-width: 848px) {
+    .panneau-menu,
+    .fb-panel {
+        flex-direction: column;
+    }
+
+    .liens-menu,
+    .fb-menu-links,
+    .apercus-menu,
+    .fb-previews {
+        flex: auto;
+        width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+    .menu-principal,
+    .fb-nav,
+    .panneau-menu,
+    .fb-panel {
+        padding: 14px;
+    }
+
+    .entete-site .nom-site,
+    .fb-header .fb-wordmark {
+        font-size: 24px;
+    }
+
+    .menu-principal .rubriques-menu,
+    .fb-nav .fb-nav-list {
+        gap: 2px 6px;
+    }
+
+    .menu-principal summary,
+    .fb-nav summary,
+    .menu-principal .lien-menu {
+        font-size: 12px;
+    }
+
+    .panneau-menu,
+    .fb-panel {
+        max-height: 62vh;
+    }
+
+    .apercu-article span,
+    .fb-preview span {
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .panneau-menu,
+    .fb-panel {
+        transition: none;
+    }
+}
+
+/* Pied de page — toutes les pages */
+
+.pied-de-page {
+    width: 94%;
+    max-width: 1328px;
+    margin: 0 auto;
+    padding: 16px 0 28px;
+    border-top: 1px solid #d7cadf;
+    color: #554861;
+}
+
+.pied-de-page p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.liens-pied-de-page ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 20px;
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+}
+
+.liens-pied-de-page a {
+    color: #642da1;
+}
+
+/* Frise chronologique de index.html et timeline.html */
 
 .frise-sommaire {
     display: flex;
@@ -96,7 +511,6 @@ header .dropdown-item:focus {
     z-index: 0;
 }
 
-
 .frise-sommaire li {
     position: relative;
     z-index: 1;
@@ -118,49 +532,368 @@ header .dropdown-item:focus {
     content: "";
     width: 16px;
     height: 16px;
-    background-color: rgb(251, 246, 200); 
+    background-color: rgb(251, 246, 200);
     border: 3px solid blueviolet;
     border-radius: 50%;
     margin-bottom: 8px;
     transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
-
 .frise-sommaire a:hover::before {
     background-color: blueviolet;
     transform: scale(1.2);
 }
 
-.titre-page{
-    max-width: 1100px;   
-    margin: 50px auto;
-    padding: 0 30px;
-
+.frise-sommaire {
+    box-sizing: border-box;
 }
 
+@media (max-width: 640px) {
+    .frise-sommaire,
+    .frise-accueil .frise-sommaire {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 13px 4px;
+        padding: 0 4px;
+    }
 
-.titre-page{
-    text-align: left;
+    .frise-sommaire::before {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .frise-sommaire a::before {
+        transition: none;
+    }
+}
+
+/* Accueil : index.html */
+
+.contenu-accueil {
+    width: 94%;
+    max-width: 1328px;
+    margin: 0 auto;
+    padding: 22px 0 56px;
+}
+
+.banniere-tendances {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    overflow: hidden;
+    padding: 32px;
+    border-radius: 22px;
+    background: #eaddf4;
+}
+
+.figure-tendances {
+    min-width: 0;
+    margin: 0;
+    padding: 12px;
+    border: 1px solid #cfbade;
+    border-radius: 16px;
+    background: #f7effa;
+}
+
+.figure-tendances img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.figure-tendances figcaption {
+    padding: 9px 4px 0;
+    color: #554861;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+}
+
+/* graphique. */
+.emplacement-graphique {
+    min-height: 145px;
+    aspect-ratio: 1.9;
+    border: 1px solid #d6bee7;
+    border-radius: 10px;
+    background-color: #ede0f5;
+}
+
+.banniere-tendances h1 {
+    margin: 0;
+    color: #271b30;
     font-family: 'Chakra Petch', sans-serif;
-    font-weight: 900;
-    color: blueviolet;
-
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 1;
+    letter-spacing: -2px;
 }
+
+.texte-banniere p {
+    max-width: 380px;
+    margin: 16px 0 0;
+    color: #554861;
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+.section-accueil {
+    margin-top: 56px;
+}
+
+.entete-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px 16px;
+    margin-bottom: 15px;
+}
+
+.entete-section h2 {
+    margin: 0;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 1.1;
+    letter-spacing: -.045em;
+}
+
+.lien-section,
+.contenu-classement-marques a {
+    color: #642da1;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-underline-offset: .22em;
+}
+
+.grille-articles {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.carte-actualite {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #d7cadf;
+    border-radius: 14px;
+    background: #fffdfa;
+}
+
+.carte-actualite img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.35;
+    object-fit: cover;
+    object-position: center 32%;
+    background: #eee3f6;
+}
+
+.texte-article {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 11px;
+    padding: 16px;
+}
+
+.carte-actualite h3 {
+    margin: 0;
+    font-size: inherit;
+}
+
+.carte-actualite h3 a {
+    display: block;
+    color: #271b30;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 700;
+    font-size: 19px;
+    line-height: 1.25;
+    text-decoration: none;
+}
+
+.carte-actualite h3 a:hover,
+.carte-actualite h3 a:focus-visible {
+    color: #642da1;
+    text-decoration: underline;
+}
+
+.texte-article p {
+    margin: 0;
+    color: #554861;
+    font-size: 12px;
+}
+
+.classement-marques,
+.frise-accueil {
+    border: 1px solid #d7cadf;
+    border-radius: 16px;
+    background: #fffdfa;
+}
+
+.entete-classement {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 16px;
+    padding: 16px 24px;
+    border-bottom: 1px solid #d7cadf;
+}
+
+.entete-classement h3 {
+    margin: 0;
+    color: #642da1;
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.sous-titre-classement {
+    color: #554861;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+.contenu-classement-marques {
+    padding: 10px 24px 16px;
+}
+
+.liste-marques {
+    margin: 0;
+    padding-left: 29px;
+}
+
+.liste-marques li {
+    padding: 9px 2px;
+    border-bottom: 1px solid #d7cadf;
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.liste-marques li::marker,
+.variation-rang {
+    color: #642da1;
+}
+
+.variation-rang {
+    float: right;
+}
+
+.contenu-classement-marques p {
+    margin: 11px 0 0;
+    font-size: 13px;
+}
+
+.frise-accueil {
+    padding: 24px 32px;
+}
+
+.frise-accueil .frise-sommaire {
+    max-width: none;
+    margin: 0;
+    align-items: start;
+}
+
+.frise-accueil .frise-sommaire::before {
+    left: 8%;
+    right: 8%;
+    background: #d7cadf;
+}
+
+.frise-accueil .frise-sommaire li {
+    flex: 1;
+}
+
+.frise-accueil .frise-sommaire a {
+    color: #642da1;
+    white-space: nowrap;
+}
+
+.frise-accueil .frise-sommaire a::before {
+    border-color: #642da1;
+    background: #fffdfa;
+}
+
+.frise-accueil .frise-sommaire a:hover::before {
+    background: #642da1;
+}
+
+@media (max-width: 950px) {
+    .banniere-tendances h1 {
+        font-size: 52px;
+    }
+
+    .banniere-tendances {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 848px) {
+    .grille-articles {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .banniere-tendances,
+    .frise-accueil {
+        padding: 16px;
+    }
+
+    .banniere-tendances h1 {
+        font-size: 38px;
+    }
+
+    .entete-section h2 {
+        font-size: 28px;
+    }
+
+    .carte-actualite h3 a {
+        font-size: 17px;
+    }
+
+    .banniere-tendances {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .banniere-tendances h1 br {
+        display: none;
+    }
+}
+
+@media (max-width: 432px) {
+    .grille-articles {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Timeline: timeline.html */
+
 .article-timeline {
     max-width: 1100px;
     margin: 50px auto;
-    padding: 0 30px; 
+    padding: 0 30px;
 }
 
 .section-periode {
     max-width: 1100px;
     margin: 50px auto;
-    padding: 40px 45px; 
+    padding: 40px 45px;
     background-color: rgb(255, 251, 217);
     border: 2px solid blueviolet;
     border-radius: 20px;
 }
-
 
 .introduction-periode {
     text-align: left;
@@ -168,7 +901,7 @@ header .dropdown-item:focus {
     max-width: 850px;
 }
 
-.introduction-periode h3 {
+.introduction-periode h2 {
     font-family: 'Chakra Petch', sans-serif;
     font-weight: 700;
     color: blueviolet;
@@ -190,7 +923,7 @@ header .dropdown-item:focus {
  font-family: 'Chakra Petch', sans-serif;
 }
 
-.zone-texte h4 {
+.zone-texte h3 {
     font-family: 'Chakra Petch', sans-serif;
     font-weight: 700;
     color: blueviolet;
@@ -200,7 +933,6 @@ header .dropdown-item:focus {
 .zone-texte p:last-child {
     margin-bottom: 0;
 }
-
 
 .zone-image {
     flex: 1;
@@ -223,7 +955,6 @@ header .dropdown-item:focus {
     color: #333;
 }
 
-
 .intro-illustree {
     display: flex;
     align-items: center;
@@ -236,13 +967,12 @@ header .dropdown-item:focus {
     text-align: left;
 }
 
-.texte-sans-cadre h3 {
+.texte-sans-cadre h2 {
     font-family: 'Chakra Petch', sans-serif;
     font-weight: 700;
     color: blueviolet;
     margin-bottom: 15px;
 }
-
 
 .bloc-biographie {
     background-color: rgb(255, 246, 161);
@@ -251,21 +981,20 @@ header .dropdown-item:focus {
     padding: 30px 35px;
 }
 
-.bloc-biographie h4 {
+.bloc-biographie h3 {
     font-family: 'Chakra Petch', sans-serif;
     font-weight: 700;
     color: blueviolet;
     margin-bottom: 20px;
 }
 
-.bloc-biographie h5 {
+.bloc-biographie h4 {
     font-family: 'Chakra Petch', sans-serif;
     font-weight: 600;
     color: blueviolet;
     margin-top: 22px;
     margin-bottom: 10px;
 }
-
 
 .galerie-creations {
     display: grid;
@@ -284,7 +1013,7 @@ header .dropdown-item:focus {
     padding: 18px;
 }
 
-.carte-creation h6 {
+.carte-creation h5 {
     font-family: 'Chakra Petch', sans-serif;
     font-weight: 700;
     color: blueviolet;
@@ -297,7 +1026,7 @@ header .dropdown-item:focus {
 }
 
 .image-creation {
-    margin: auto 0 0 0; 
+    margin: auto 0 0 0;
 }
 
 .image-creation img {
@@ -309,20 +1038,26 @@ header .dropdown-item:focus {
     display: block;
 }
 
-/*LATEST*/
+@media (max-width: 640px) {
+    .section-periode {
+        padding: 18px;
+    }
 
+    .bloc-portrait,
+    .intro-illustree {
+        flex-direction: column;
+    }
 
-.titre-page {
-    font-family: 'Chakra Petch', sans-serif;
-    font-weight: 700;
-    color: blueviolet;
+    .galerie-creations {
+        grid-template-columns: 1fr;
+    }
 }
 
+/* Actualités:latest.html */
 
 .catalogue-articles .col {
     display: flex;
 }
-
 
 .case-article {
     display: flex;
@@ -340,7 +1075,6 @@ header .dropdown-item:focus {
     transform: translateY(-4px);
     box-shadow: 0 8px 18px rgba(138, 43, 226, 0.18);
 }
-
 
 .titre-article {
     font-family: 'Chakra Petch', sans-serif;
@@ -362,7 +1096,6 @@ header .dropdown-item:focus {
     color: blueviolet;
 }
 
-
 .image-article {
     margin: 0 0 15px 0;
 }
@@ -370,19 +1103,16 @@ header .dropdown-item:focus {
 .image-article img {
     width: 100%;
     height: 300px;
-    object-fit: cover; 
-   
-   
+    object-fit: cover;
+
     display: block;
 }
-
 
 .intro-article {
     font-size: 0.95rem;
     color: #222;
     margin-bottom: 15px;
 }
-
 
 .date-article {
     margin-top: auto;
@@ -392,8 +1122,8 @@ header .dropdown-item:focus {
     color: blueviolet;
 }
 
-
-/*ARTICLES*/
+/* Articles:article-alexander.html, article-coperni.html, article-hermes.html,
+   article-kamad.html, article-saint-laurent.html, article-versace.html */
 
 .page-article {
     max-width: 900px;
@@ -403,7 +1133,6 @@ header .dropdown-item:focus {
     border-radius: 20px;
     padding: 45px 50px;
 }
-
 
 .entete-article {
     text-align: center;
@@ -434,7 +1163,6 @@ header .dropdown-item:focus {
     margin-bottom: 0;
 }
 
-
 .image-principale-article {
     text-align: center;
     margin: 0 auto 40px auto;
@@ -444,7 +1172,7 @@ header .dropdown-item:focus {
 .image-principale-article img {
     width: 100%;
     max-height: 460px;
-    object-fit: cover;  
+    object-fit: cover;
     display: block;
     margin: 0 auto;
 }
@@ -456,19 +1184,18 @@ header .dropdown-item:focus {
     color: #444;
 }
 
-
 .contenu-article {
     max-width: 720px;
     margin: 0 auto;
 }
 
-.contenu-article h3 {
+.contenu-article h2 {
     font-family: 'Chakra Petch', sans-serif;
     font-weight: 700;
     color: blueviolet;
     margin-top: 32px;
     margin-bottom: 14px;
-    text-align: left; 
+    text-align: left;
 }
 
 .contenu-article p {
@@ -477,7 +1204,6 @@ header .dropdown-item:focus {
     color: #1a1a1a;
     margin-bottom: 16px;
 }
-
 
 .retour-catalogue {
     max-width: 720px;
@@ -501,7 +1227,75 @@ header .dropdown-item:focus {
     color: rgb(245, 236, 156);
 }
 
-/*RANKINGS*/
+.disposition-article {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.sommaire-article {
+    position: sticky;
+    top: 20px;
+    width: 235px;
+    flex-shrink: 0;
+}
+
+.sommaire-article p {
+    margin: 0 0 12px;
+    color: #642da1;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.sommaire-article ul {
+    list-style: none;
+    margin: 0;
+    padding-left: 14px;
+    border-left: 2px solid #642da1;
+}
+
+.sommaire-article li {
+    margin-bottom: 8px;
+}
+
+.sommaire-article a {
+    display: block;
+    color: #642da1;
+}
+
+.sommaire-article a:hover,
+.sommaire-article a:focus-visible {
+    font-weight: 700;
+}
+
+.disposition-article .page-article {
+    flex: 1;
+    min-width: 0;
+}
+
+.contenu-article h2 {
+    scroll-margin-top: 20px;
+}
+
+@media (max-width: 991px) {
+    .disposition-article {
+        display: block;
+    }
+
+    .sommaire-article {
+        position: static;
+        width: auto;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 640px) {
+    .disposition-article .page-article {
+        padding: 20px;
+    }
+}
+
+/* Classements:lists.html */
 
 .bloc-deroulant {
     border: 2px solid blueviolet !important;
@@ -509,7 +1303,6 @@ header .dropdown-item:focus {
     overflow: hidden;
     background-color: transparent;
 }
-
 
 .bouton-classement {
     background-color: rgb(252, 247, 200) !important;
@@ -531,38 +1324,34 @@ header .dropdown-item:focus {
     padding: 20px;
 }
 
-
 .liste-lignes {
     list-style: none;
     padding: 0;
     margin: 0;
     display: flex;
     flex-direction: column;
-    gap: 10px; 
+    gap: 10px;
 }
-
 
 .ligne-classement {
     display: flex;
     align-items: stretch;
-    gap: 10px; 
+    gap: 10px;
     font-family: 'Chakra Petch', sans-serif;
     font-weight: 700;
     font-size: 1.05rem;
 }
-
 
 .case-principale {
     flex: 1;
     display: flex;
     align-items: center;
     gap: 20px;
-    background-color: #e0aaff; 
+    background-color: #e0aaff;
     color: #1a1a1a;
     border: 2px solid blueviolet;
     padding: 12px 18px;
 }
-
 
 .case-evolution {
     width: 75px;
@@ -584,4 +1373,215 @@ header .dropdown-item:focus {
 
 .intro-classement a:hover {
     text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+    .case-principale {
+        min-width: 0;
+        gap: 8px;
+        overflow-wrap: anywhere;
+    }
+
+    .case-evolution {
+        width: auto;
+        min-width: 56px;
+    }
+}
+
+/* Présentation de glossaire.html, bibliotheque.html et mentions.html */
+
+.page-glossaire,
+.page-bibliographie,
+.page-mentions {
+    box-sizing: border-box;
+    width: 94%;
+    max-width: 760px;
+    margin: 32px auto;
+    padding: 24px;
+    border: 1px solid #d7cadf;
+    border-radius: 16px;
+    background-color: #fffdfa;
+}
+
+.page-glossaire h1,
+.page-bibliographie h1,
+.page-mentions h1 {
+    margin-top: 0;
+    color: #642da1;
+    font-family: 'Chakra Petch', sans-serif;
+}
+
+/* Glossaire: glossaire.html */
+
+.page-glossaire dt {
+    scroll-margin-top: 20px;
+    color: #642da1;
+    font-weight: 700;
+}
+
+.page-glossaire dd {
+    margin: 4px 0 18px;
+    line-height: 1.5;
+}
+
+.page-glossaire dt:target {
+    background-color: #eee3f6;
+}
+
+.source-definition {
+    display: block;
+    margin-top: 4px;
+    color: #554861;
+}
+
+.source-definition a,
+.liste-sources a {
+    color: #642da1;
+}
+
+.liste-sources li {
+    margin-bottom: 8px;
+}
+
+.ancien-lien-glossaire a {
+    color: #642da1;
+}
+
+/* Lien de secours pour les anciennes adresses du glossaire. */
+.ancien-lien-glossaire {
+    display: none;
+    margin: 24px auto;
+    text-align: center;
+}
+
+.ancien-lien-glossaire:target {
+    display: block;
+}
+
+.retour-lecture {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    padding: 10px 16px;
+    background-color: #642da1;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Bibliothèque: bibliotheque.html */
+
+/* Références  Zotero */
+.page-bibliographie .csl-bib-body {
+    line-height: 1.35;
+    margin-left: 32px;
+    text-indent: -32px;
+}
+
+.page-bibliographie .csl-entry {
+    margin-bottom: 16px;
+    overflow-wrap: anywhere;
+}
+
+.page-bibliographie .csl-entry a {
+    color: #642da1;
+}
+
+/* Mentions légales: mentions.html */
+
+.page-mentions a {
+    color: #642da1;
+}
+
+.page-mentions section {
+    margin-top: 24px;
+}
+
+.page-mentions h2 {
+    color: #642da1;
+    font-size: 22px;
+}
+
+/* Archives: archive.html */
+
+article[itemtype="https://schema.org/CollectionPage"] > .titre-page,
+.intro-archives,
+.maison {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 30px;
+}
+
+article[itemtype="https://schema.org/CollectionPage"] > .titre-page {
+    font-family: 'Chakra Petch', sans-serif;
+    color: blueviolet;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.intro-archives {
+    margin-top: 0;
+    font-family: 'Chakra Petch', sans-serif;
+}
+
+.maison h2 {
+    font-family: 'Chakra Petch', sans-serif;
+    color: blueviolet;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-bottom: 2px solid blueviolet;
+    padding-bottom: 0.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.sommaire-archives ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0 0;
+}
+
+.sommaire-archives a {
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: blueviolet;
+}
+
+.sommaire-archives a:hover {
+    color: #1a1a1a;
+}
+
+.defile {
+    background-color: #079bb9;
+    color: #ffffff;
+    font-family: 'Chakra Petch', sans-serif;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.defile video {
+    display: block;
+    background: #000;
+    aspect-ratio: 16 / 9;
+}
+
+.defile .corps {
+    padding: 1rem;
+}
+
+.defile h3 {
+    font-weight: 700;
+}
+
+.defile .infos {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
 }

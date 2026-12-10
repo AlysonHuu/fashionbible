@@ -1,69 +1,167 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr-FR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Classements officiels des meilleures marques, mannequins et défilés du moment — Fashion Bible.">
-    <title>Rankings — Fashion Bible</title>
+    <title>Rankings:Fashion Bible</title>
+    <meta name="description" content="Consultez les classements des marques influentes, des mannequins et des défilés attendus, avec leurs sources.">
+    <meta name="author" content="Lina Otsmane, Alyson Hu">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#f5ec9c">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Fashion Bible">
+    <meta property="og:title" content="Rankings — Marques, mannequins et défilés">
+    <meta property="og:description" content="Consultez les classements des marques influentes, des mannequins et des défilés attendus, avec leurs sources.">
+
+    <meta property="og:url" content="https://alysonhuu.github.io/fashionbible/lists.html">
+    <meta property="og:image" content="https://alysonhuu.github.io/fashionbible/images/Coperni-defile.webp">
+    <meta property="og:image:secure_url" content="https://alysonhuu.github.io/fashionbible/images/Coperni-defile.webp">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:width" content="2560">
+    <meta property="og:image:height" content="1440">
+    <meta property="og:image:alt" content="Silhouette sur le podium de Coperni.">
+
     <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
-    <link rel="stylesheet" href="alyson.css">
 </head>
 <body>
 
-    <header class="py-4">
-        <h1 class="text-center">FASHION BIBLE</h1>
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+<header class="entete-site">
+    <nav class="menu-principal" aria-label="Navigation principale">
+        <a class="nom-site" href="index.html" aria-label="Fashion Bible, accueil">FASHION BIBLE</a>
+        <ul class="rubriques-menu">
+            <li>
+                <details name="rubriques">
+                    <summary>Archives</summary>
+                    <div class="panneau-menu">
+                        <div class="liens-menu">
+                            <div><p class="titre-groupe">Bibliothèque</p>
+                            <ul>
+                                <li><a href="archive.html">Toutes les archives</a></li>
+                                <li><a href="archive.html#filtre">Rechercher un défilé</a></li>
+                                <li><a href="archive.html#dior">Dior</a></li>
+                                <li><a href="archive.html#alexander-mcqueen">Alexander McQueen</a></li>
+                                <li><a href="archive.html#yves-saint-laurent">Yves Saint Laurent</a></li>
+                            </ul></div>
+                        </div>
 
-  
-        <nav aria-label="Navigation principale">
-            <ul class="nav justify-content-center">
-                <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
-                <li class="nav-item"><a class="nav-link" href="#partie-2">Forecast</a></li>
-                <li class="nav-item"><a class="nav-link" href="latest.html">Latest</a></li>
-                <li class="nav-item"><a class="nav-link" href="#partie-4">Next</a></li>
-                <li class="nav-item"><a class="nav-link" href="#partie-5">Archives</a></li>
-                <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="timeline.html" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-current="page">
-                    Timeline
-                </a>
-                <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="timeline.html">TIMELINE</a></li>
-                    <li><a class="dropdown-item" href="timeline.html#1700-1900">1700 – 1900 : Les origines</a></li>
-                    <li><a class="dropdown-item" href="timeline.html#1852-1870">1852 – 1870 : L'empire des crinolines</a></li>
-                    <li><a class="dropdown-item" href="timeline.html#1900-1930">1900 – 1930 : La mode moderne</a></li>
-                    <li><a class="dropdown-item" href="timeline.html#1940-1960">1940 – 1960 : Du rationnement au New Look</a></li>
-                    <li><a class="dropdown-item" href="timeline.html#1970-1985">1970 – 1985 : Liberté et rébellion</a></li>
-                    <li><a class="dropdown-item" href="timeline.html#1990-2000">1990 – 2000 : Minimalisme et groupes de luxe</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="timeline.html#glossaire">Glossaire</a></li>
-                </ul>
+                    </div>
+                </details>
             </li>
-                <li class="nav-item"><a class="nav-link" href="#partie-7">Radar</a></li>
-                <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="lists.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                    Rankings
-                </a>
-                <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="lists.html">RANKINGS</a></li>
-                    <li><a class="dropdown-item" href="lists.html#titre-marques">Top 10 — Hottest Brands</a></li>
-                    <li><a class="dropdown-item" href="lists.html#titre-mannequins">Top 9 — Mannequins printemps 2027</a></li>
-                    <li><a class="dropdown-item" href="lists.html#titre-defiles-2026">Top 11 — Défilés attendus PE 2026</a></li>
-                    <li><a class="dropdown-item" href="lists.html#titre-mannequins-2025">Top 10 — Mannequins stars 2025</a></li>
-                    <li><a class="dropdown-item" href="lists.html#titre-mannequins-25-ans">Mannequins des 25 dernières années</a></li>
-                </ul>
+            <li>
+                <details name="rubriques">
+                    <summary>History</summary>
+                    <div class="panneau-menu">
+                        <div class="liens-menu">
+                            <div><p class="titre-groupe">Les périodes</p>
+                            <ul>
+                                <li><a href="timeline.html#1700-1900">1700 – 1900 : Les origines</a></li>
+                                <li><a href="timeline.html#1852-1870">1852 – 1870 : L&#x27;empire des crinolines</a></li>
+                                <li><a href="timeline.html#1900-1930">1900 – 1930 : La mode moderne</a></li>
+                            </ul></div>
+                            <div><p class="titre-groupe">De l’après-guerre aux années 2000</p>
+                            <ul>
+                                <li><a href="timeline.html#1940-1960">1940 – 1960 : Du rationnement au New Look</a></li>
+                                <li><a href="timeline.html#1970-1985">1970 – 1985 : Liberté et rébellion</a></li>
+                                <li><a href="timeline.html#1990-2000">1990 – 2000 : Minimalisme et groupes de luxe</a></li>
+                            </ul></div>
+                            <div><p class="titre-groupe">Repères</p>
+                            <ul>
+                                <li><a href="timeline.html">Voir la timeline</a></li>
+                            </ul></div>
+                        </div>
+
+                    </div>
+                </details>
             </li>
-                <li class="nav-item"><a class="nav-link" href="#glossaire">Glossaire</a></li>
-            </ul>
-        </nav>
+            <li>
+                <details name="rubriques">
+                    <summary>Trends</summary>
+                    <div class="panneau-menu">
+                        <div class="liens-menu">
+                            <div><p class="titre-groupe">Les tendances du moment</p>
+                            <ul>
+                                <li><a href="index.html#tendances">Voir la bannière Trends</a></li>
+                            </ul></div>
+                            <div><p class="titre-groupe">À suivre</p><ul><li>Couleurs et motifs</li><li>Matières et silhouettes</li></ul></div>
+                        </div>
 
-    
-    </header>
+                    </div>
+                </details>
+            </li>
+            <li>
+                <details name="rubriques">
+                    <summary>Radar</summary>
+                    <div class="panneau-menu">
+                        <div class="liens-menu">
+                            <div><p class="titre-groupe">Talents et labels à surveiller</p><ul><li>Designers émergents</li><li>Marques de niche</li><li>Nouvelles directions artistiques</li></ul><p class="note-menu">Rubrique en préparation.</p></div>
+                        </div>
 
-    <main class="container my-5">
+                    </div>
+                </details>
+            </li>
+            <li>
+                <details name="rubriques">
+                    <summary>Latest</summary>
+                    <div class="panneau-menu">
+                        <div class="liens-menu">
+                            <div><p class="titre-groupe">Actualités</p>
+                            <ul>
+                                <li><a href="latest.html">Toutes les actualités</a></li>
+                            </ul></div>
+                            <div><p class="titre-groupe">À lire</p>
+                            <ul>
+                                <li><a href="article-coperni.html">Coperni</a></li>
+                                <li><a href="article-versace.html">Versace</a></li>
+                                <li><a href="article-hermes.html">Hermès</a></li>
+                                <li><a href="article-saint-laurent.html">Saint Laurent</a></li>
+                                <li><a href="article-alexander.html">Alexander McQueen</a></li>
+                                <li><a href="article-kamad.html">Upcycling</a></li>
+                            </ul></div>
+                        </div>
+                        <div class="apercus-menu">
+                        <a class="apercu-article" href="article-coperni.html"><img src="images/Coperni-defile.webp" alt="" loading="lazy" decoding="async"><span>Coperni</span></a>
+                        <a class="apercu-article" href="article-versace.html"><img src="images/Pieter-Mulier.png" alt="" loading="lazy" decoding="async"><span>Versace</span></a>
+                        <a class="apercu-article" href="article-hermes.html"><img src="images/hermes.avif" alt="" loading="lazy" decoding="async"><span>Hermès</span></a>
+                        </div>
+                    </div>
+                </details>
+            </li>
+            <li>
+                <details name="rubriques">
+                    <summary>Rankings</summary>
+                    <div class="panneau-menu">
+                        <div class="liens-menu">
+                            <div><p class="titre-groupe">Classements</p>
+                            <ul>
+                                <li><a href="lists.html" aria-current="page">Tous les classements</a></li>
+                                <li><a href="lists.html#titre-marques">Top 10 — Hottest Brands</a></li>
+                                <li><a href="lists.html#titre-defiles-2026">Top 11 — Défilés attendus PE 2026</a></li>
+                            </ul></div>
+                            <div><p class="titre-groupe">Mannequins</p>
+                            <ul>
+                                <li><a href="lists.html#titre-mannequins">Top 9 — Mannequins printemps 2027</a></li>
+                                <li><a href="lists.html#titre-mannequins-2025">Top 10 — Mannequins stars 2025</a></li>
+                                <li><a href="lists.html#titre-mannequins-25-ans">Mannequins des 25 dernières années</a></li>
+                            </ul></div>
+                        </div>
+
+                    </div>
+                </details>
+            </li>
+            <li><a class="lien-menu" href="glossaire.html">Glossaire</a></li>
+            <li><a class="lien-menu" href="bibliotheque.html">Bibliothèque</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main tabindex="-1" id="contenu" class="container my-5">
         <article class="article-principal">
 
-            <h2 class="titre-page mb-4">RANKINGS</h2>
+            <h1 class="titre-page mb-4">RANKINGS</h1>
 
             <section id="section-classements" class="bloc-classements">
    
@@ -72,11 +170,11 @@
 
      
         <div class="accordion-item bloc-deroulant mb-4">
-            <h3 class="accordion-header" id="titre-marques">
+            <h2 class="accordion-header" id="titre-marques">
                 <button class="accordion-button collapsed bouton-classement" type="button" data-bs-toggle="collapse" data-bs-target="#contenu-marques" aria-expanded="false" aria-controls="contenu-marques">
                     TOP 10 — HOTTEST BRANDS
                 </button>
-            </h3>
+            </h2>
 
             <div id="contenu-marques" class="accordion-collapse collapse" aria-labelledby="titre-marques">
                 <div class="accordion-body contenu-classement">
@@ -167,11 +265,11 @@
 
     
         <div class="accordion-item bloc-deroulant mb-4">
-            <h3 class="accordion-header" id="titre-mannequins">
+            <h2 class="accordion-header" id="titre-mannequins">
                 <button class="accordion-button collapsed bouton-classement" type="button" data-bs-toggle="collapse" data-bs-target="#contenu-mannequins" aria-expanded="false" aria-controls="contenu-mannequins">
                     TOP 9 — MANNEQUINS RÉVÉLATIONS DU PRINTEMPS 2027
                 </button>
-            </h3>
+            </h2>
 
             <div id="contenu-mannequins" class="accordion-collapse collapse" aria-labelledby="titre-mannequins">
                 <div class="accordion-body contenu-classement">
@@ -256,11 +354,11 @@
         </div>
      
 <div class="accordion-item bloc-deroulant mb-4">
-    <h3 class="accordion-header" id="titre-defiles-2026">
+    <h2 class="accordion-header" id="titre-defiles-2026">
         <button class="accordion-button collapsed bouton-classement" type="button" data-bs-toggle="collapse" data-bs-target="#contenu-defiles-2026" aria-expanded="false" aria-controls="contenu-defiles-2026">
             TOP 11 — LES DÉFILÉS LES PLUS ATTENDUS DE LA FASHION WEEK PRINTEMPS-ÉTÉ 2026
         </button>
-    </h3>
+    </h2>
 
     <div id="contenu-defiles-2026" class="accordion-collapse collapse" aria-labelledby="titre-defiles-2026">
         <div class="accordion-body contenu-classement">
@@ -386,11 +484,11 @@
 </div>
 
 <div class="accordion-item bloc-deroulant mb-4">
-    <h3 class="accordion-header" id="titre-mannequins-2025">
+    <h2 class="accordion-header" id="titre-mannequins-2025">
         <button class="accordion-button collapsed bouton-classement" type="button" data-bs-toggle="collapse" data-bs-target="#contenu-mannequins-2025" aria-expanded="false" aria-controls="contenu-mannequins-2025">
             TOP 10 — LES MANNEQUINS STARS QUI ONT MARQUÉ L'ANNÉE 2025
         </button>
-    </h3>
+    </h2>
 
     <div id="contenu-mannequins-2025" class="accordion-collapse collapse" aria-labelledby="titre-mannequins-2025">
         <div class="accordion-body contenu-classement">
@@ -483,11 +581,11 @@
 </div>
          
 <div class="accordion-item bloc-deroulant mb-4">
-    <h3 class="accordion-header" id="titre-mannequins-25-ans">
+    <h2 class="accordion-header" id="titre-mannequins-25-ans">
         <button class="accordion-button collapsed bouton-classement" type="button" data-bs-toggle="collapse" data-bs-target="#contenu-mannequins-25-ans" aria-expanded="false" aria-controls="contenu-mannequins-25-ans">
             LES MANNEQUINS QUI ONT MARQUÉ CES 25 DERNIÈRES ANNÉES
         </button>
-    </h3>
+    </h2>
 
     <div id="contenu-mannequins-25-ans" class="accordion-collapse collapse" aria-labelledby="titre-mannequins-25-ans">
         <div class="accordion-body contenu-classement">
@@ -914,6 +1012,13 @@
 
     <footer class="text-center py-4">
         <p>Réalisé par Lina Otsmane et Alyson Hu — Projet Web Fashion Bible 2026</p>
+        <nav class="liens-pied-de-page" aria-label="Informations du site">
+            <ul>
+                <li><a href="mentions.html">Mentions légales</a></li>
+                <li><a href="mentions.html#licence">CC BY-NC-ND 4.0</a></li>
+                <li><a href="mailto:Alyson.Hu@etu.univ-paris1.fr?subject=Contact%20Fashion%20Bible&amp;body=Bonjour%2C%0D%0A%0D%0AJe%20vous%20contacte%20au%20sujet%20de%20">Nous contacter</a></li>
+            </ul>
+        </nav>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
