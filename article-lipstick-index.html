@@ -239,7 +239,30 @@
 <p>En 2020, Wenying Li, Chen Zhen et Jeffrey H. Dorfman publient dans la revue <i>Applied Economics</i> une étude portant sur les ventes de rouges à lèvres aux États-Unis entre 2006 et 2016. Ils constatent que l'élasticité-revenu de la demande passe de 0,31 à 0,05 pendant la crise financière de 2007-2009, avant de retrouver son niveau initial en 2014.</p>
 <p>Derrière ce jargon économique se cache l'observation suivante : en période de récession, notre consommation de rouge à lèvres devient moins sensible aux variations de nos revenus.</p>
 <p>Cela ne signifie pas que nous nous précipitons systématiquement chez Sephora à chaque effondrement boursier, mais que certains petits plaisirs résistent étonnamment bien aux restrictions budgétaires.</p>
-<!-- Graphique à intégrer après vérification des données : economistes -->
+<figure class="graphique-trends">
+    <p class="numero-figure">FASHION BIBLE — TRENDS / DATA 01</p>
+
+    <h3 lang="en">The Economics of a Lipstick</h3>
+
+    <p>Élasticité-revenu de la demande de rouge à lèvres aux États-Unis.</p>
+
+    <canvas id="graphique-elasticite"
+        role="img"
+        aria-label="L'élasticité-revenu passe de 0,31 à 0,05 pendant la récession, puis retrouve 0,31 au deuxième trimestre 2014.">
+    </canvas>
+
+    <figcaption>
+        Fig. 01 — Évolution de l'élasticité-revenu de la demande de rouge à lèvres.
+        Source : Li, Zhen et Dorfman (2020),
+        <cite>Applied Economics</cite>.
+        <a href="https://doi.org/10.1080/00036846.2019.1693701">Consulter l'étude</a>.
+    </figcaption>
+
+    <a class="lien-donnees"
+        href="data/lipstick-elasticite.csv" download>
+        Télécharger les données (.csv)
+    </a>
+</figure>
 <h2 id="seduction" tabindex="-1">Séduire ou simplement se faire plaisir ?</h2>
 <p>En 2012, la psychologue Sarah E. Hill et ses collaborateurs tentent de comprendre les ressorts psychologiques de ce comportement. Leurs expériences révèlent que l'exposition à un contexte de récession peut renforcer l'intérêt des participantes pour certains produits de beauté haut de gamme.</p>
 <p>Leur interprétation, issue de la psychologie évolutionniste, associe notamment ce phénomène à la volonté d'accroître son attractivité auprès de partenaires disposant de ressources économiques.</p>
@@ -247,7 +270,30 @@
 <p>Cette interprétation est d'ailleurs nuancée par une étude publiée en 2020 par Daniel MacDonald et Yasemin Dildar. En analysant les dépenses cosmétiques des ménages américains pendant la Grande Récession, les chercheurs constatent une augmentation de ces dépenses chez les femmes âgées de 18 à 40 ans, sans identifier la recherche d'un partenaire ou d'un emploi comme facteur explicatif.</p>
 <p>Leurs résultats suggèrent plutôt un transfert des dépenses vestimentaires vers les cosmétiques.</p>
 <p>Et si, finalement, nous cherchions simplement à préserver quelques plaisirs dans un quotidien qui nous en demande toujours davantage ?</p>
-<!-- Graphique à intégrer après vérification des données : seduction -->
+<figure class="graphique-trends">
+    <p class="numero-figure">FASHION BIBLE — TRENDS / DATA 02</p>
+
+    <h3 lang="en">Beauty in Times of Crisis</h3>
+
+    <p>Désir d'achat déclaré selon le contexte économique expérimental.</p>
+
+    <canvas id="graphique-consommation"
+        role="img"
+        aria-label="Comparaison des intentions d'achat du groupe témoin et du groupe exposé à la récession. Seule la hausse du score des produits d'attractivité haut de gamme est statistiquement significative.">
+    </canvas>
+
+    <figcaption>
+        Fig. 02 — Scores moyens de désir d'achat sur une échelle de 1 à 7.
+        Source : Hill et al. (2012), expérience 4, p. 284.
+        Échantillon de 64 participantes.
+        <a href="https://doi.org/10.1037/a0028657">Consulter l'étude</a>.
+    </figcaption>
+
+    <a class="lien-donnees"
+        href="data/lipstick-consommation.csv" download>
+        Télécharger les données (.csv)
+    </a>
+</figure>
 <h2 id="luxe" tabindex="-1">Le luxe en format de poche</h2>
 <p>Les maisons de mode ont bien compris la puissance de ces petits objets.</p>
 <p>Posséder un sac Hermès et posséder un rouge à lèvres Hermès ne relèvent évidemment pas du même investissement financier. Pourtant, dans les deux cas, on acquiert un objet signé, une fraction de l'identité de la maison, de son esthétique et de l'imaginaire qu'elle entretient.</p>
@@ -283,5 +329,8 @@
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<script src="trends.js"></script>
 </body>
 </html>
