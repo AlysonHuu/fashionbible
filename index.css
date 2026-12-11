@@ -1310,7 +1310,7 @@ header .dropdown-item:focus {
 }
 
 .bouton-classement {
-    background-color: rgb(252, 247, 200) !important;
+    background-color: rgb(245, 231, 255) !important;
     color: blueviolet !important;
     font-family: 'Chakra Petch', sans-serif;
     font-weight: 700;
@@ -1321,11 +1321,11 @@ header .dropdown-item:focus {
 
 .bouton-classement:not(.collapsed) {
     background-color: blueviolet !important;
-    color: rgb(245, 236, 156) !important;
+    color: rgb(245, 231, 255)!important;
 }
 
 .contenu-classement {
-    background-color: rgb(245, 236, 156);
+    background-color: rgb(245, 231, 255);
     padding: 20px;
 }
 
