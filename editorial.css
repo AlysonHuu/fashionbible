@@ -1,0 +1,27 @@
+/* Articles éditoriaux Trends — styles isolés */
+body.dossier-trends { background: #feffc8; color: #271b30; }
+.dossier-trends main.dossier { max-width: 1160px; margin: 40px auto; padding: 0 24px; }
+.dossier-trends .ouverture-dossier { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); align-items: center; background: #eaddf4; padding: clamp(24px, 4vw, 48px); border-radius: 22px; }
+.dossier-trends .ouverture-dossier h1 { font-family: 'Chakra Petch', sans-serif; font-size: clamp(2rem, 4.5vw, 4rem); line-height: 1.08; color: #271b30 !important; margin: 16px 0; }
+.dossier-trends .chapô { font: 500 1.05rem/1.7 Montserrat, sans-serif; }
+.dossier-trends .sujets-dossier, .dossier-trends .rubrique-dossier { color: #642da1; font-size: .85rem; }
+.dossier-trends figure { margin: 0; min-width: 0; }
+.dossier-trends main img { display: block; width: 100%; max-width: 100%; height: auto; }
+.dossier-trends .ouverture-dossier img { max-height: 540px; object-fit: contain; }
+.dossier-trends figcaption { font: 400 .75rem/1.5 Montserrat, sans-serif; color: #65566c; margin-top: 9px; }
+.dossier-trends .corps-dossier { max-width: 920px; margin: 48px auto; }
+.dossier-trends .corps-dossier p, .dossier-trends .corps-dossier li { font: 400 1rem/1.85 Montserrat, sans-serif; }
+.dossier-trends .corps-dossier h2 { font: 700 clamp(1.5rem, 3vw, 2.25rem)/1.2 'Chakra Petch', sans-serif; color: #271b30; margin: 36px 0 18px; }
+.dossier-trends .bloc-editorial { display: flow-root; margin: 42px 0; }
+.dossier-trends .bloc-editorial h2 { margin-top: 0; }
+.dossier-trends .photo-editoriale { float: left; width: 36%; margin: 0 32px 18px 0; }
+.dossier-trends .photo-droite { float: right; margin: 0 0 18px 32px; }
+.dossier-trends .photo-editoriale img { max-height: 460px; object-fit: contain; }
+.dossier-trends .citation-marge { background: #eaddf4; padding: 28px; text-align: center; font-size: clamp(1.3rem, 3vw, 2rem) !important; font-style: italic !important; }
+.dossier-trends .sommaire-article { margin-top: 20px; position: static; width: auto; }
+.dossier-trends .retour-dossier { text-align: center; margin: 32px 0; }
+@media (max-width: 700px) {
+ .dossier-trends main.dossier { padding: 0 16px; margin: 20px auto; }
+ .dossier-trends .ouverture-dossier { grid-template-columns: 1fr; }
+ .dossier-trends .photo-editoriale, .dossier-trends .photo-droite { float: none; width: 100%; max-width: 420px; margin: 0 auto 24px; }
+}
