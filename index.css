@@ -27,7 +27,7 @@ header h1 {
     color: blueviolet;
 }
 
-/* Pages au fond crème — index.html, glossaire.html, bibliotheque.html, mentions.html */
+/* Background des pages :index.html, glossaire.html, bibliotheque.html, mentions.html */
 
 .page-accueil {
     margin: 0;
@@ -44,7 +44,7 @@ header h1 {
     font-family: 'Montserrat', sans-serif;
 }
 
-/* Navigation de toutes les pages — les classes fb- servent dans archive.html */
+/* Navigation de toutes les pages : les classes fb- servent dans archive.html */
 
 header nav,header .nav-link,header .dropdown-menu, header .dropdown-item {
     font-family: 'Chakra Petch', sans-serif !important;
@@ -261,7 +261,6 @@ header .dropdown-item:focus {
     box-shadow: 0 20px 44px rgba(39, 27, 48, 0.16);
 }
 
-/* Sur les anciens navigateurs, le menu se ferme sans animation. */
 @supports not selector(details::details-content) {
     .menu-principal details:not([open]) > .panneau-menu,
     .fb-nav details:not([open]) > .fb-panel {
@@ -270,7 +269,7 @@ header .dropdown-item:focus {
 }
 
 @supports selector(details::details-content) {
-    /* RIDEAU : on garde le panneau visible jusqu’à la fin de la fermeture. */
+
     .menu-principal details::details-content,
     .fb-nav details::details-content {
         content-visibility: visible;
@@ -278,7 +277,7 @@ header .dropdown-item:focus {
 
     .panneau-menu,
     .fb-panel {
-        /* Le bas du panneau remonte jusqu’en haut. */
+    
         clip-path: inset(0 -48px 100%);
         visibility: hidden;
         pointer-events: none;
@@ -289,7 +288,6 @@ header .dropdown-item:focus {
     .menu-principal details[open] > .panneau-menu,
     .fb-nav details[open] > .fb-panel {
         z-index: 3;
-        /* Le panneau est entièrement visible, ombre comprise. */
         clip-path: inset(-48px);
         visibility: visible;
         pointer-events: auto;
@@ -458,7 +456,7 @@ header .dropdown-item:focus {
     }
 }
 
-/* Pied de page — toutes les pages */
+/* Pied de page pour toutes les pages */
 
 .pied-de-page {
     width: 94%;
@@ -569,7 +567,7 @@ header .dropdown-item:focus {
     }
 }
 
-/* Accueil — index.html */
+/* Accueil: index.html */
 
 .contenu-accueil {
     width: 94%;
@@ -612,7 +610,7 @@ header .dropdown-item:focus {
     font-size: 13px;
 }
 
-/* Zone réservée au futur graphique. */
+/* graphique. */
 .emplacement-graphique {
     min-height: 145px;
     aspect-ratio: 1.9;
@@ -1054,7 +1052,7 @@ header .dropdown-item:focus {
     }
 }
 
-/* Actualités — latest.html */
+/* Actualités:latest.html */
 
 .catalogue-articles .col {
     display: flex;
@@ -1123,7 +1121,7 @@ header .dropdown-item:focus {
     color: blueviolet;
 }
 
-/* Articles — article-alexander.html, article-coperni.html, article-hermes.html,
+/* Articles: article-alexander.html, article-coperni.html, article-hermes.html,
    article-kamad.html, article-saint-laurent.html, article-versace.html */
 
 .page-article {
@@ -1296,7 +1294,7 @@ header .dropdown-item:focus {
     }
 }
 
-/* Classements — lists.html */
+/* Classements: lists.html */
 
 .bloc-deroulant {
     border: 2px solid blueviolet !important;
@@ -1389,7 +1387,7 @@ header .dropdown-item:focus {
     }
 }
 
-/* Présentation commune à glossaire.html, bibliotheque.html et mentions.html */
+/* Présentation glossaire.html, bibliotheque.html et mentions.html */
 
 .page-glossaire,
 .page-bibliographie,
@@ -1412,7 +1410,7 @@ header .dropdown-item:focus {
     font-family: 'Chakra Petch', sans-serif;
 }
 
-/* Glossaire — glossaire.html */
+/* Glossaire:glossaire.html */
 
 .page-glossaire dt {
     scroll-margin-top: 20px;
@@ -1448,7 +1446,7 @@ header .dropdown-item:focus {
     color: #642da1;
 }
 
-/* Lien de secours pour les anciennes adresses du glossaire. */
+
 .ancien-lien-glossaire {
     display: none;
     margin: 24px auto;
@@ -1471,7 +1469,7 @@ header .dropdown-item:focus {
     cursor: pointer;
 }
 
-/* Bibliothèque — bibliotheque.html */
+/* Bibliothèque : bibliotheque.html */
 
 /* Références exportées par Zotero */
 .page-bibliographie .csl-bib-body {
@@ -1489,7 +1487,7 @@ header .dropdown-item:focus {
     color: #642da1;
 }
 
-/* Mentions légales — mentions.html */
+/* Mentions légales : mentions.html */
 
 .page-mentions a {
     color: #642da1;
@@ -1504,7 +1502,7 @@ header .dropdown-item:focus {
     font-size: 22px;
 }
 
-/* Archives — archive.html */
+/* Archives: archive.html */
 
 article[itemtype="https://schema.org/CollectionPage"] > .titre-page,
 .intro-archives,
@@ -1587,7 +1585,7 @@ article[itemtype="https://schema.org/CollectionPage"] > .titre-page {
     letter-spacing: 0.08em;
 }
 
-/* Tendances — trends.html */
+/* Tendances: trends.html */
 
 #trends .case-article {
     min-width: 0;
@@ -1622,7 +1620,7 @@ article[itemtype="https://schema.org/CollectionPage"] > .titre-page {
         min-height: 0;
     }
 }
-/* TRENDS — Graphiques des articles */
+/* TRENDS:Graphiques des articles */
 
 .contenu-article .graphique-trends {
     background: #fcf8f2;
