@@ -8,6 +8,7 @@
     <meta name="author" content="Lina Otsmane, Alyson Hu">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#f5ec9c">
+    <!-- Titre, résumé et image utilisés quand la page est partagée. -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="fr_FR">
     <meta property="og:site_name" content="Fashion Bible">
@@ -22,13 +23,16 @@
     <meta property="og:image:height" content="1440">
     <meta property="og:image:alt" content="Silhouette sur le podium de Coperni.">
 
+    <!-- Polices, styles Bootstrap, puis styles de Fashion Bible. -->
     <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
+    <!-- Le premier lien au clavier donne accès au contenu sans parcourir le menu. -->
     <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+<!-- Menu commun du site. Le même nom sur les blocs details permet de les ouvrir un à la fois. -->
 <header class="entete-site">
     <nav class="menu-principal" aria-label="Navigation principale">
         <a class="nom-site" href="index.html" aria-label="Fashion Bible, accueil">FASHION BIBLE</a>
@@ -159,6 +163,10 @@
     </nav>
 </header>
 
+    <!--
+        La page et ses classements sont décrits avec des attributs Schema.org dans le HTML.
+        Un ItemList représente un classement. Chaque ListItem reprend le rang et le nom affichés.
+    -->
     <main tabindex="-1" id="contenu" class="container my-5" itemscope itemtype="https://schema.org/CollectionPage">
         <link itemprop="url" href="https://alysonhuu.github.io/fashionbible/lists.html">
         <meta itemprop="inLanguage" content="fr-FR">
@@ -169,10 +177,15 @@
             <section id="section-classements" class="bloc-classements">
    
 
+    <!--
+        Chaque bouton ouvre le panneau dont l’identifiant figure dans data-bs-target.
+        Si un identifiant change, vérifier aussi aria-controls et aria-labelledby.
+    -->
     <div class="accordion" id="liste-classements">
 
      
         <div class="accordion-item bloc-deroulant mb-4" itemprop="mainEntity" itemscope itemtype="https://schema.org/ItemList">
+            <!-- Classement des marques établi par Lyst. -->
             <h2 class="accordion-header" itemprop="name" id="titre-marques">
                 <button class="accordion-button collapsed bouton-classement" type="button" data-bs-toggle="collapse" data-bs-target="#contenu-marques" aria-expanded="false" aria-controls="contenu-marques">
                     TOP 10 — HOTTEST BRANDS
@@ -268,6 +281,7 @@
 
     
         <div class="accordion-item bloc-deroulant mb-4" itemprop="mainEntity" itemscope itemtype="https://schema.org/ItemList">
+            <!-- Mannequins révélations du printemps 2027 selon Vogue. -->
             <h2 class="accordion-header" itemprop="name" id="titre-mannequins">
                 <button class="accordion-button collapsed bouton-classement" type="button" data-bs-toggle="collapse" data-bs-target="#contenu-mannequins" aria-expanded="false" aria-controls="contenu-mannequins">
                     TOP 9 — MANNEQUINS RÉVÉLATIONS DU PRINTEMPS 2027
@@ -357,6 +371,7 @@
         </div>
      
 <div class="accordion-item bloc-deroulant mb-4" itemprop="mainEntity" itemscope itemtype="https://schema.org/ItemList">
+    <!-- Sélection des défilés attendus pour le printemps et l’été 2026. -->
     <h2 class="accordion-header" itemprop="name" id="titre-defiles-2026">
         <button class="accordion-button collapsed bouton-classement" type="button" data-bs-toggle="collapse" data-bs-target="#contenu-defiles-2026" aria-expanded="false" aria-controls="contenu-defiles-2026">
             TOP 11 — LES DÉFILÉS LES PLUS ATTENDUS DE LA FASHION WEEK PRINTEMPS-ÉTÉ 2026
@@ -487,6 +502,7 @@
 </div>
 
 <div class="accordion-item bloc-deroulant mb-4" itemprop="mainEntity" itemscope itemtype="https://schema.org/ItemList">
+    <!-- Sélection annuelle des mannequins par Vogue. -->
     <h2 class="accordion-header" itemprop="name" id="titre-mannequins-2025">
         <button class="accordion-button collapsed bouton-classement" type="button" data-bs-toggle="collapse" data-bs-target="#contenu-mannequins-2025" aria-expanded="false" aria-controls="contenu-mannequins-2025">
             TOP 10 — LES MANNEQUINS STARS QUI ONT MARQUÉ L'ANNÉE 2025
@@ -584,6 +600,7 @@
 </div>
          
 <div class="accordion-item bloc-deroulant mb-4" itemprop="mainEntity" itemscope itemtype="https://schema.org/ItemList">
+    <!-- Sélection de mannequins sur vingt-cinq ans par Vogue. -->
     <h2 class="accordion-header" itemprop="name" id="titre-mannequins-25-ans">
         <button class="accordion-button collapsed bouton-classement" type="button" data-bs-toggle="collapse" data-bs-target="#contenu-mannequins-25-ans" aria-expanded="false" aria-controls="contenu-mannequins-25-ans">
             LES MANNEQUINS QUI ONT MARQUÉ CES 25 DERNIÈRES ANNÉES
@@ -1013,6 +1030,7 @@
         </article>
     </main>
 
+    <!-- Crédits, licence et contact communs aux pages du site. -->
     <footer class="text-center py-4">
         <p>Réalisé par Lina Otsmane et Alyson Hu — Projet Web Fashion Bible 2026</p>
         <nav class="liens-pied-de-page" aria-label="Informations du site">
@@ -1024,6 +1042,7 @@
         </nav>
     </footer>
 
+    <!-- Le script Bootstrap ouvre et ferme les panneaux et met à jour aria-expanded. -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
