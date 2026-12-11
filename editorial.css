@@ -25,3 +25,28 @@ body.dossier-trends { background: #feffc8; color: #271b30; }
  .dossier-trends .ouverture-dossier { grid-template-columns: 1fr; }
  .dossier-trends .photo-editoriale, .dossier-trends .photo-droite { float: none; width: 100%; max-width: 420px; margin: 0 auto 24px; }
 }
+body.dossier-trends .corps-dossier {
+  box-sizing: border-box;
+  max-width: 1080px;
+  margin: 32px auto;
+  padding: clamp(20px, 5vw, 64px);
+  background: #fffdfa;
+  border: 1px solid #d7cadf;
+  border-radius: 22px;
+  display: flow-root;
+}
+.dossier-trends .corps-dossier .bloc-editorial { display: flow-root; }
+.dossier-trends .ouverture-dossier svg { display: block; width: 100%; height: auto; }
+.dossier-lipstick .corps-dossier .contenu-article { max-width: none; width: auto; padding: 0; }
+.dossier-lipstick .corps-dossier .graphique-trends { margin: 28px 0; max-width: 100%; }
+body.page-trends { --bs-body-bg: #feffc8; background: #feffc8 !important; color: #271b30; }
+body.page-trends #trends > header { background: #eaddf4; border: 1px solid #d7cadf; border-radius: 22px; padding: clamp(24px, 4vw, 48px); }
+body.page-trends #trends > header h1 { color: #271b30 !important; }
+body.page-trends #trends p { font-family: Montserrat, sans-serif; }
+body.page-trends #trends .case-article { background: #fffdfa; border: 1px solid #d7cadf; border-radius: 18px; display: flex; flex-direction: column; padding: 22px; }
+body.page-trends #trends .titre-article { color: #271b30 !important; min-height: 3.2em; font-size: 1.3rem; }
+body.page-trends #trends .image-article { margin: 0 0 16px; }
+body.page-trends #trends .image-article img, body.page-trends #trends .image-article svg { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
+body.page-trends #trends .image-article svg { object-fit: contain; }
+body.page-trends #trends .case-article .btn { align-self: flex-start; margin-top: auto; background: #271b30; border-color: #271b30; }
+@media (max-width: 767px) { body.page-trends #trends .titre-article { min-height: 0; } }
