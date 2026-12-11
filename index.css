@@ -31,7 +31,7 @@ header h1 {
 
 .page-accueil {
     margin: 0;
-    background: #fcf8f2;
+    background: #feffc8;
 }
 
 .page-accueil *,
@@ -148,7 +148,7 @@ header .dropdown-item:focus {
     padding: 6px 24px;
     border: 1px solid #d7cadf;
     border-radius: 22px;
-    background: #fffdfa;
+    background: #feffc8;
 }
 
 .entete-site .nom-site,
@@ -257,7 +257,7 @@ header .dropdown-item:focus {
     padding: 32px;
     border: 1px solid #d7cadf;
     border-radius: 22px;
-    background: #fffdfa;
+    background: #feffc8;
     box-shadow: 0 20px 44px rgba(39, 27, 48, 0.16);
 }
 
