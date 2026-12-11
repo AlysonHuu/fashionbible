@@ -25,6 +25,54 @@
 
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap">
     <link rel="stylesheet" href="index.css">
+    <style>
+        /* Mise en avant éditoriale : uniquement les deux nouvelles bannières. */
+        .banniere-tendances.accueil-editorial {
+            display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+            align-items: center; gap: clamp(24px, 4vw, 64px);
+            padding: clamp(20px, 3vw, 44px); margin-bottom: 30px;
+            background: #eaddf4; border-radius: 24px;
+        }
+        .banniere-tendances.accueil-editorial-dossier { background: #fffdfa; }
+        .accueil-editorial .accueil-editorial-visuel {
+            margin: 0; padding: 0; border: 0; background: transparent;
+            min-width: 0; box-shadow: none; width: 100%;
+        }
+        .accueil-editorial-visuel a { display: block; }
+        .accueil-editorial-visuel img {
+            display: block; width: 100%; height: auto; aspect-ratio: 4 / 3;
+            object-fit: cover; border-radius: 12px;
+        }
+        .accueil-editorial .accueil-editorial-texte { min-width: 0; max-width: none; }
+        .accueil-editorial .accueil-editorial-categorie {
+            font: 700 .8rem/1.5 Montserrat, sans-serif; letter-spacing: .08em;
+            color: #642da1; margin: 0 0 14px;
+        }
+        .accueil-editorial .accueil-editorial-texte h1,
+        .accueil-editorial .accueil-editorial-texte h2 {
+            font: 700 clamp(1.8rem, 3.5vw, 3.5rem)/1.08 'Chakra Petch', sans-serif;
+            color: #271b30; margin: 0 0 20px; overflow-wrap: break-word;
+        }
+        .accueil-editorial h1 a, .accueil-editorial h2 a { color: inherit; text-decoration: none; }
+        .accueil-editorial h1 a:hover, .accueil-editorial h2 a:hover { text-decoration: underline; }
+        .accueil-editorial .accueil-editorial-texte > p:not(.accueil-editorial-categorie) {
+            font: 400 clamp(.95rem, 1.4vw, 1.15rem)/1.65 Montserrat, sans-serif;
+            color: #51465a; margin: 0 0 22px;
+        }
+        .accueil-editorial .accueil-editorial-action {
+            display: block; width: fit-content; color: #642da1; font-weight: 700;
+            text-decoration: underline; text-underline-offset: 4px; margin-bottom: 14px;
+        }
+        .accueil-editorial .accueil-editorial-rubrique {
+            display: block; width: fit-content; color: #271b30; font-size: .85rem;
+            text-decoration: underline; text-underline-offset: 3px;
+        }
+        .accueil-editorial a:focus-visible { outline: 2px solid #642da1; outline-offset: 4px; }
+        @media (max-width: 760px) {
+            .banniere-tendances.accueil-editorial { grid-template-columns: minmax(0, 1fr); }
+            .accueil-editorial-dossier .accueil-editorial-visuel { grid-row: 1; }
+        }
+    </style>
 </head>
 <body class="page-accueil">
 <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -211,18 +259,34 @@
 </header>
 <!-- list definition -->
 <main id="contenu" class="contenu-accueil" tabindex="-1">
-    <section class="banniere-tendances" id="tendances" aria-labelledby="titre-tendances">
-        <figure class="figure-tendances">
-            <!-- Remplacer .emplacement-graphique par une image du graphique avec un texte alternatif. -->
-            <div class="emplacement-graphique" aria-hidden="true"></div>
-            <!-- Indiquer ici la période, l’unité et la source du graphique. Ajouter un tableau si les données doivent être consultables. -->
-            <figcaption>Graphique à venir</figcaption>
+    <section class="banniere-tendances accueil-editorial" id="tendances" aria-labelledby="titre-tendances">
+        <figure class="figure-tendances accueil-editorial-visuel">
+            <a href="article-hemline-index.html" aria-label="Lire l’analyse Hemline Index">
+                <img src="images/hemline-index.jpg" alt="Silhouette en minijupe du défilé Miu Miu printemps-été 2022" decoding="async" fetchpriority="high">
+            </a>
         </figure>
-        <div class="texte-banniere">
-            <h1 id="titre-tendances">Les tendances<br> du moment</h1>
-            <!-- Remplacer ce paragraphe par le décryptage de la sélection. -->
-            <p>Explorez les tendances de la mode et découvrez ce qu’elles racontent de notre époque.</p>
+        <div class="texte-banniere accueil-editorial-texte">
+            <p class="accueil-editorial-categorie">TRENDS — ÉCONOMIE &amp; SOCIÉTÉ</p>
+            <h1 id="titre-tendances"><a href="article-hemline-index.html" lang="en">Hemline Index: Are We All Becoming Sl*ts?</a></h1>
+            <p>Et si la longueur de nos jupes racontait l’état de notre économie ? Retour sur une théorie à la croisée de la mode, de la sociologie et des cycles économiques.</p>
+            <a class="accueil-editorial-action" href="article-hemline-index.html">Lire l’analyse <span aria-hidden="true">→</span></a>
+            <a class="accueil-editorial-rubrique" href="trends.html">Découvrir toutes les tendances</a>
         </div>
+    </section>
+
+    <section class="banniere-tendances accueil-editorial accueil-editorial-dossier" id="dossiers" aria-labelledby="titre-dossier">
+        <div class="texte-banniere accueil-editorial-texte">
+            <p class="accueil-editorial-categorie">RADAR — LE DOSSIER</p>
+            <h2 id="titre-dossier"><a href="article-lvmh-prize.html" lang="en">LVMH Prize 2026: Who Gets to Shape the Future of Fashion?</a></h2>
+            <p>Au-delà de la récompense, le prix LVMH interroge le rôle des grandes institutions du luxe dans la construction de la création émergente.</p>
+            <a class="accueil-editorial-action" href="article-lvmh-prize.html">Lire le dossier <span aria-hidden="true">→</span></a>
+            <a class="accueil-editorial-rubrique" href="radar.html">Découvrir tous nos portraits et dossiers</a>
+        </div>
+        <figure class="figure-tendances accueil-editorial-visuel">
+            <a href="article-lvmh-prize.html" aria-label="Lire le dossier LVMH Prize 2026">
+                <img src="images/lvmh-prize.jpg" alt="Cérémonie du prix LVMH 2026" loading="lazy" decoding="async">
+            </a>
+        </figure>
     </section>
 
     <section class="section-accueil" aria-labelledby="titre-actualites">
