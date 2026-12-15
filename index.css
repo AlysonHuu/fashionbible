@@ -1432,6 +1432,15 @@ a[href*="glossaire.html#def-"]:focus-visible,
     outline-offset: 2px;
 }
 
+/* Met en évidence le mot atteint depuis le glossaire. */
+a[id^="lecture-"] {
+    scroll-margin-top: 6rem;
+}
+
+a[id^="lecture-"]:target {
+    background-color: var(--fb-lilas);
+}
+
 .page-glossaire dt {
     scroll-margin-top: 20px;
     color: #642da1;
