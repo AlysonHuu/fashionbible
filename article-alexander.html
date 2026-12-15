@@ -42,40 +42,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
-    <!--
-        Données Schema.org de l’article au format JSON-LD.
-        En cas de modification, reporter ici le titre, la date, les noms ou l’image qui changent.
-    -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "NewsArticle",
-      "url": "https://alysonhuu.github.io/fashionbible/article-alexander.html",
-      "description": "Seán McGirr quitte la direction artistique d’Alexander McQueen. L’article revient sur son passage et le repositionnement de la maison.",
-      "inLanguage": "fr-FR",
-      "headline": "Alexander McQueen perd son directeur artistique : Kering veut tout changer.",
-      "datePublished": "2026-10-15",
-      "author": [
-        {
-          "@type": "Person",
-          "name": "Alyson Hu"
-        },
-        {
-          "@type": "Person",
-          "name": "Lina Otsmane"
-        }
-      ],
-      "image": "https://alysonhuu.github.io/fashionbible/images/ALEXANDER-MCQUEEN-SEAN-MCGIRR-INTERVIEW-vogue-business-story.jpg.webp",
-      "publisher": {
-        "@type": "Organization",
-        "name": "Fashion Bible"
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://alysonhuu.github.io/fashionbible/article-alexander.html"
-      }
-    }
-    </script>
 </head>
 <body>
 
@@ -223,11 +189,16 @@
             </ul>
         </nav>
 
-        <article class="page-article">
+        <article class="page-article" itemscope itemtype="https://schema.org/NewsArticle">
+            <link itemprop="url" href="https://alysonhuu.github.io/fashionbible/article-alexander.html">
+            <meta itemprop="description" content="Seán McGirr quitte la direction artistique d’Alexander McQueen. L’article revient sur son passage et le repositionnement de la maison.">
+            <meta itemprop="inLanguage" content="fr-FR">
+            <link itemprop="mainEntityOfPage" href="https://alysonhuu.github.io/fashionbible/article-alexander.html">
+            <span itemprop="publisher" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="Fashion Bible"></span>
 
          
             <header class="entete-article">
-                <h1 class="titre-grand-article">Alexander McQueen perd son directeur artistique : Kering veut tout changer.</h1>
+                <h1 class="titre-grand-article" itemprop="headline">Alexander McQueen perd son directeur artistique : Kering veut tout changer.</h1>
 
                 <p class="resume-article">
                     Après trois ans à la tête de la maison, Seán McGirr quitte Alexander McQueen. 
@@ -236,13 +207,13 @@
 
                 <!-- La date est écrite en toutes lettres. L’attribut datetime donne sa valeur au format année, mois, jour. -->
                 <p class="date-publication">
-                    Publié le <time datetime="2026-10-15">15 octobre 2026</time> — Par Alyson Hu &amp; Lina Otsmane
+                    Publié le <time datetime="2026-10-15" itemprop="datePublished">15 octobre 2026</time> — Par <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Alyson Hu</span></span> &amp; <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">Lina Otsmane</span></span>
                 </p>
             </header>
 
 
             <figure class="image-principale-article">
-                <img src="images/ALEXANDER-MCQUEEN-SEAN-MCGIRR-INTERVIEW-vogue-business-story.jpg.webp" class="img-fluid" alt="Seàn McGirr, ancien directeur artistique d'Alexander McQueen.">
+                <img src="images/ALEXANDER-MCQUEEN-SEAN-MCGIRR-INTERVIEW-vogue-business-story.jpg.webp" class="img-fluid" alt="Seàn McGirr, ancien directeur artistique d'Alexander McQueen." itemprop="image">
                 <figcaption>Seàn McGirr photo </figcaption>
             </figure>
 

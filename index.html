@@ -37,17 +37,6 @@
     <meta property="og:image:height" content="1440">
     <meta property="og:image:alt" content="Silhouette sur le podium de Coperni.">
 
-    <!-- Données structurées Schema.org. -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Fashion Bible",
-      "description": "Explorez les tendances mode, les actualités de la haute couture, le classement des marques du moment et la frise historique de Fashion Bible.",
-      "url": "https://alysonhuu.github.io/fashionbible/",
-      "inLanguage": "fr-FR"
-    }
-    </script>
 
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap">
     <link rel="stylesheet" href="index.css">
@@ -284,7 +273,11 @@
     </nav>
 </header>
 <!-- list definition -->
-<main id="contenu" class="contenu-accueil" tabindex="-1">
+<main id="contenu" class="contenu-accueil" tabindex="-1" itemscope itemtype="https://schema.org/WebSite">
+    <meta itemprop="name" content="Fashion Bible">
+    <link itemprop="url" href="https://alysonhuu.github.io/fashionbible/">
+    <meta itemprop="description" content="Explorez les tendances mode, les actualités de la haute couture, le classement des marques du moment et la frise historique de Fashion Bible.">
+    <meta itemprop="inLanguage" content="fr-FR">
     <section class="banniere-tendances accueil-editorial" id="tendances" aria-labelledby="titre-tendances">
         <figure class="figure-tendances accueil-editorial-visuel">
             <a href="article-hemline-index.html" aria-label="Lire l’analyse Hemline Index">
