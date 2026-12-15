@@ -1418,6 +1418,20 @@ header .dropdown-item:focus {
 
 /* Glossaire:glossaire.html */
 
+/* Mots qui renvoient à une définition du glossaire. */
+a[href*="glossaire.html#def-"],
+.page-glossaire a[href^="#def-"] {
+    color: var(--fb-violet);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+a[href*="glossaire.html#def-"]:focus-visible,
+.page-glossaire a[href^="#def-"]:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
 .page-glossaire dt {
     scroll-margin-top: 20px;
     color: #642da1;
